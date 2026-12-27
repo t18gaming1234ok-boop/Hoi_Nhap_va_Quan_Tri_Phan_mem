@@ -1,0 +1,21 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vite/
+
+# Local manual backups & Blender autosave copies
+_backup_*/
+*.blend1
+*.blend2
+
+# Environment & logs
+.env
+.env.local
+*.log
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

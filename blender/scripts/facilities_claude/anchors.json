@@ -1,0 +1,234 @@
+{
+ "TT_Lobby": [
+  [
+   "lb-desk",
+   "QUẦY LỄ TÂN",
+   "Đá cẩm thạch & vách gỗ",
+   -2.86,
+   2.0,
+   -4.44
+  ],
+  [
+   "lb-tower",
+   "MÔ HÌNH THÁP 3D",
+   "Vòm kính & đài phun",
+   -2.26,
+   3.6,
+   -0.26
+  ],
+  [
+   "lb-gates",
+   "CỔNG SINH TRẮC",
+   "Speed gates",
+   3.69,
+   1.6,
+   -0.93
+  ],
+  [
+   "lb-led",
+   "MÀN LED CONG",
+   "Showcase TT GROUP",
+   10.83,
+   3.0,
+   1.52
+  ],
+  [
+   "lb-vip",
+   "VIP LOUNGE",
+   "Khu chờ cao cấp",
+   -8.45,
+   1.4,
+   -6.23
+  ],
+  [
+   "lb-cafe",
+   "WELCOME CAFE",
+   "Cà phê đón tiếp",
+   5.77,
+   1.8,
+   6.36
+  ],
+  [
+   "lb-vest",
+   "SẢNH ĐỆM",
+   "Lối vào chính",
+   -14.35,
+   2.6,
+   -0.13
+  ]
+ ],
+ "TT_Security": [
+  [
+   "sc-soc",
+   "PHÒNG SOC / CCTV",
+   "Tường camera cong",
+   -0.23,
+   3.2,
+   -6.46
+  ],
+  [
+   "sc-booth",
+   "CHỐT BẢO VỆ",
+   "Bốt gác 4 mặt kính",
+   -2.11,
+   3.0,
+   3.54
+  ],
+  [
+   "sc-barrier",
+   "BARIE KIỂM SOÁT",
+   "Làn xe ra vào",
+   -11.43,
+   1.8,
+   3.14
+  ],
+  [
+   "sc-turn",
+   "CỔNG NGƯỜI ĐI BỘ",
+   "Turnstiles sinh trắc",
+   -6.97,
+   1.8,
+   -0.34
+  ],
+  [
+   "sc-brief",
+   "PHÒNG GIAO BAN",
+   "Họp đội an ninh",
+   5.14,
+   1.8,
+   0.97
+  ],
+  [
+   "sc-carts",
+   "BÃI XE TUẦN TRA",
+   "2 trụ sạc xe điện",
+   11.43,
+   2.4,
+   -1.03
+  ]
+ ],
+ "TT_Medical": [
+  [
+   "md-triage",
+   "TIẾP ĐÓN & PHÂN LOẠI",
+   "Sảnh chờ bệnh nhân",
+   -7.06,
+   1.9,
+   2.12
+  ],
+  [
+   "md-exam",
+   "PHÒNG KHÁM",
+   "Bác sĩ tư vấn",
+   -7.63,
+   1.8,
+   -5.62
+  ],
+  [
+   "md-er",
+   "CẤP CỨU",
+   "Giường ICU & xe cấp cứu",
+   -0.4,
+   2.4,
+   -5.81
+  ],
+  [
+   "md-ward",
+   "LƯU TRÚ HỒI SỨC",
+   "3 giường có rèm",
+   7.51,
+   2.0,
+   -5.5
+  ],
+  [
+   "md-nurse",
+   "TRẠM Y TÁ",
+   "Trung tâm điều phối",
+   0.28,
+   1.9,
+   -0.0
+  ],
+  [
+   "md-pharm",
+   "NHÀ THUỐC & XÉT NGHIỆM",
+   "Dược phẩm & lab",
+   8.19,
+   2.2,
+   -0.19
+  ],
+  [
+   "md-physio",
+   "VẬT LÝ TRỊ LIỆU",
+   "Phục hồi chức năng",
+   7.63,
+   1.5,
+   5.75
+  ]
+ ],
+ "TT_Recreation": [
+  [
+   "rc-esport",
+   "SÂN KHẤU ESPORTS",
+   "Arcade & racing sim",
+   -9.89,
+   2.6,
+   -6.09
+  ],
+  [
+   "rc-pool",
+   "BIDA & BÓNG BÀN",
+   "Billiards · Air hockey",
+   -4.0,
+   1.8,
+   -5.57
+  ],
+  [
+   "rc-vr",
+   "VR ARENA",
+   "4 giàn đa hướng",
+   2.4,
+   2.8,
+   -5.57
+  ],
+  [
+   "rc-golf",
+   "GOLF MÔ PHỎNG",
+   "Indoor golf bay",
+   7.31,
+   3.2,
+   -5.57
+  ],
+  [
+   "rc-climb",
+   "VÁCH LEO NÚI",
+   "Bouldering",
+   12.29,
+   3.2,
+   -4.26
+  ],
+  [
+   "rc-bar",
+   "BAR BOARD GAME",
+   "Giải khát & trò chơi bàn",
+   2.86,
+   1.9,
+   2.26
+  ],
+  [
+   "rc-dine",
+   "KHU ĂN UỐNG",
+   "Refreshment bar",
+   -3.71,
+   1.4,
+   5.57
+  ],
+  [
+   "rc-massage",
+   "MASSAGE & POD",
+   "Thư giãn",
+   9.43,
+   1.9,
+   6.61
+  ]
+ ]
+}

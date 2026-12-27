@@ -1,0 +1,889 @@
+{
+  "scenes": {
+    "TT_Campus": {
+      "slug": "campus",
+      "modelUrl": "/models/campus.glb",
+      "labels": [
+        {
+          "title": "TÒA TRỤ SỞ TT GROUP",
+          "subtitle": "",
+          "anchor": [
+            -31.52,
+            26.068,
+            -0.102
+          ]
+        },
+        {
+          "title": "TÒA Y TẾ",
+          "subtitle": "",
+          "anchor": [
+            11.98,
+            15.668,
+            -13.102
+          ]
+        },
+        {
+          "title": "KHU VUI CHƠI",
+          "subtitle": "",
+          "anchor": [
+            25.98,
+            10.068,
+            1.898
+          ]
+        },
+        {
+          "title": "SẢNH LỄ TÂN",
+          "subtitle": "",
+          "anchor": [
+            -20.02,
+            8.068,
+            5.898
+          ]
+        },
+        {
+          "title": "CỔNG BẢO VỆ",
+          "subtitle": "",
+          "anchor": [
+            -2.02,
+            3.068,
+            14.898
+          ]
+        },
+        {
+          "title": "BẾN DU THUYỀN",
+          "subtitle": "",
+          "anchor": [
+            12.98,
+            1.068,
+            24.398
+          ]
+        },
+        {
+          "title": "Main HQ Tower",
+          "subtitle": "",
+          "anchor": [
+            -31.453,
+            24.792,
+            0.242
+          ]
+        },
+        {
+          "title": "Medical Center",
+          "subtitle": "",
+          "anchor": [
+            12.047,
+            14.392,
+            -12.758
+          ]
+        },
+        {
+          "title": "Recreation",
+          "subtitle": "",
+          "anchor": [
+            26.047,
+            8.792,
+            2.242
+          ]
+        },
+        {
+          "title": "Grand Lobby",
+          "subtitle": "",
+          "anchor": [
+            -19.953,
+            6.792,
+            6.242
+          ]
+        },
+        {
+          "title": "Gatehouse",
+          "subtitle": "",
+          "anchor": [
+            -1.953,
+            1.792,
+            15.242
+          ]
+        },
+        {
+          "title": "Marina",
+          "subtitle": "",
+          "anchor": [
+            13.047,
+            1.0,
+            24.742
+          ]
+        }
+      ],
+      "bboxMin": [
+        -600.0,
+        -2.7,
+        600.0
+      ],
+      "bboxMax": [
+        600.0,
+        42.83,
+        -600.0
+      ]
+    },
+    "TT_CEO_Thanh": {
+      "slug": "ceo-thanh",
+      "modelUrl": "/models/ceo-thanh.glb",
+      "labels": [],
+      "bboxMin": [
+        -12.2,
+        -4.1,
+        -9.2
+      ],
+      "bboxMax": [
+        12.2,
+        3.48,
+        9.2
+      ]
+    },
+    "TT_Lobby": {
+      "slug": "lobby",
+      "modelUrl": "/models/lobby.glb",
+      "labels": [
+        {
+          "title": "QUẦY LỄ TÂN",
+          "subtitle": "Đón tiếp",
+          "anchor": [
+            -0.019,
+            3.597,
+            -4.086
+          ]
+        },
+        {
+          "title": "CÀ PHÊ",
+          "subtitle": "Đồ uống",
+          "anchor": [
+            10.981,
+            2.797,
+            -3.086
+          ]
+        },
+        {
+          "title": "LOUNGE KHÁCH",
+          "subtitle": "Khu chờ",
+          "anchor": [
+            -10.019,
+            2.197,
+            1.914
+          ]
+        },
+        {
+          "title": "CỔNG AN NINH",
+          "subtitle": "Kiểm soát",
+          "anchor": [
+            -0.019,
+            1.997,
+            2.914
+          ]
+        }
+      ],
+      "bboxMin": [
+        -16,
+        -0.5,
+        -9
+      ],
+      "bboxMax": [
+        12,
+        4.8,
+        9
+      ]
+    },
+    "TT_GameDesign": {
+      "slug": "game-design",
+      "modelUrl": "/models/game-design.glb",
+      "labels": [
+        {
+          "title": "GAME DIRECTOR",
+          "subtitle": "Chỉ đạo game",
+          "anchor": [
+            -9.519,
+            4.697,
+            -5.086
+          ]
+        },
+        {
+          "title": "CỐT TRUYỆN",
+          "subtitle": "Narrative",
+          "anchor": [
+            10.981,
+            4.197,
+            -7.086
+          ]
+        },
+        {
+          "title": "CÂN BẰNG HỆ THỐNG",
+          "subtitle": "Systems & Economy",
+          "anchor": [
+            -1.519,
+            3.797,
+            -6.386
+          ]
+        },
+        {
+          "title": "THIẾT KẾ MÀN",
+          "subtitle": "Level & World",
+          "anchor": [
+            5.681,
+            3.197,
+            -4.686
+          ]
+        },
+        {
+          "title": "BÀN SA BÀN 3D",
+          "subtitle": "Level Table",
+          "anchor": [
+            -0.019,
+            2.597,
+            -0.086
+          ]
+        },
+        {
+          "title": "THẢO LUẬN",
+          "subtitle": "Brainstorming",
+          "anchor": [
+            9.281,
+            1.597,
+            3.814
+          ]
+        }
+      ],
+      "bboxMin": [
+        -14.3,
+        -8.6,
+        9.3
+      ],
+      "bboxMax": [
+        14.3,
+        4.71,
+        -9.3
+      ]
+    },
+    "TT_Art3D": {
+      "slug": "art-3d",
+      "modelUrl": "/models/art-3d.glb",
+      "labels": [
+        {
+          "title": "ART DIRECTOR",
+          "subtitle": "Chỉ đạo mỹ thuật",
+          "anchor": [
+            -0.019,
+            4.197,
+            -7.086
+          ]
+        },
+        {
+          "title": "CONCEPT ART",
+          "subtitle": "Vẽ phác thảo",
+          "anchor": [
+            7.981,
+            4.197,
+            -7.086
+          ]
+        },
+        {
+          "title": "DỰNG NHÂN VẬT 3D",
+          "subtitle": "Character Modeling",
+          "anchor": [
+            -8.019,
+            3.197,
+            -1.586
+          ]
+        },
+        {
+          "title": "GALLERY MÔ HÌNH",
+          "subtitle": "Figurines",
+          "anchor": [
+            0.981,
+            2.197,
+            4.914
+          ]
+        },
+        {
+          "title": "UI & HUD",
+          "subtitle": "Thiết kế giao diện",
+          "anchor": [
+            8.981,
+            2.197,
+            4.514
+          ]
+        }
+      ],
+      "bboxMin": [
+        -14.3,
+        -8.6,
+        9.3
+      ],
+      "bboxMax": [
+        14.32,
+        4.54,
+        -9.3
+      ]
+    },
+    "TT_Animation": {
+      "slug": "animation",
+      "modelUrl": "/models/animation.glb",
+      "labels": [
+        {
+          "title": "MOCAP STUDIO",
+          "subtitle": "Thu chuyển động",
+          "anchor": [
+            -0.019,
+            4.597,
+            -5.086
+          ]
+        },
+        {
+          "title": "CINEMATICS",
+          "subtitle": "Cắt cảnh & trailer",
+          "anchor": [
+            9.981,
+            3.797,
+            -6.086
+          ]
+        },
+        {
+          "title": "RIGGING",
+          "subtitle": "Gắn xương",
+          "anchor": [
+            -10.019,
+            3.197,
+            -4.086
+          ]
+        },
+        {
+          "title": "VFX LAB",
+          "subtitle": "Hiệu ứng kỹ năng",
+          "anchor": [
+            7.981,
+            3.197,
+            2.914
+          ]
+        },
+        {
+          "title": "HOẠT ẢNH 3D",
+          "subtitle": "Animation",
+          "anchor": [
+            -8.019,
+            2.397,
+            2.414
+          ]
+        }
+      ],
+      "bboxMin": [
+        -14.3,
+        -8.6,
+        9.3
+      ],
+      "bboxMax": [
+        14.3,
+        4.54,
+        -9.3
+      ]
+    },
+    "TT_Engineering": {
+      "slug": "engineering",
+      "modelUrl": "/models/engineering.glb",
+      "labels": [
+        {
+          "title": "BUILD FARM",
+          "subtitle": "Máy chủ",
+          "anchor": [
+            11.481,
+            4.497,
+            -5.086
+          ]
+        },
+        {
+          "title": "CODE REVIEW",
+          "subtitle": "Phòng Scrum",
+          "anchor": [
+            5.481,
+            3.797,
+            -6.086
+          ]
+        },
+        {
+          "title": "GAMEPLAY",
+          "subtitle": "Lập trình cơ chế",
+          "anchor": [
+            -9.019,
+            3.597,
+            -3.086
+          ]
+        },
+        {
+          "title": "NETCODE",
+          "subtitle": "Mạng & server",
+          "anchor": [
+            -2.019,
+            2.397,
+            4.914
+          ]
+        },
+        {
+          "title": "AI & PHYSICS",
+          "subtitle": "Trí tuệ nhân tạo",
+          "anchor": [
+            4.981,
+            2.397,
+            2.914
+          ]
+        }
+      ],
+      "bboxMin": [
+        -14.3,
+        -8.6,
+        9.3
+      ],
+      "bboxMax": [
+        14.3,
+        4.54,
+        -9.3
+      ]
+    },
+    "TT_Audio": {
+      "slug": "audio",
+      "modelUrl": "/models/audio.glb",
+      "labels": [
+        {
+          "title": "MIXING 3D",
+          "subtitle": "Bàn hoà âm",
+          "anchor": [
+            -1.019,
+            3.997,
+            -5.586
+          ]
+        },
+        {
+          "title": "PHÒNG THU",
+          "subtitle": "Recording Booth",
+          "anchor": [
+            6.981,
+            3.997,
+            -6.086
+          ]
+        },
+        {
+          "title": "SÁNG TÁC",
+          "subtitle": "Composer Suite",
+          "anchor": [
+            -10.019,
+            3.197,
+            -2.086
+          ]
+        },
+        {
+          "title": "SFX",
+          "subtitle": "Xử lý hiệu ứng",
+          "anchor": [
+            -2.019,
+            1.997,
+            4.914
+          ]
+        },
+        {
+          "title": "FOLEY",
+          "subtitle": "Tiếng động",
+          "anchor": [
+            9.281,
+            1.597,
+            1.214
+          ]
+        }
+      ],
+      "bboxMin": [
+        -14.3,
+        -8.6,
+        9.3
+      ],
+      "bboxMax": [
+        14.3,
+        4.54,
+        -9.3
+      ]
+    },
+    "TT_QA": {
+      "slug": "qa",
+      "modelUrl": "/models/qa.glb",
+      "labels": [
+        {
+          "title": "BUG TRACKING",
+          "subtitle": "Lỗi & FPS",
+          "anchor": [
+            10.981,
+            4.197,
+            -7.086
+          ]
+        },
+        {
+          "title": "PLAYTEST PODS",
+          "subtitle": "PC & Console",
+          "anchor": [
+            -1.019,
+            3.997,
+            -7.086
+          ]
+        },
+        {
+          "title": "QA WORKSTATIONS",
+          "subtitle": "Kiểm thử lỗi",
+          "anchor": [
+            -9.019,
+            3.597,
+            -0.086
+          ]
+        },
+        {
+          "title": "VR / AR ZONE",
+          "subtitle": "Thực tế ảo",
+          "anchor": [
+            7.981,
+            2.597,
+            3.914
+          ]
+        },
+        {
+          "title": "MOBILE FARM",
+          "subtitle": "Kiểm thử di động",
+          "anchor": [
+            -1.019,
+            2.197,
+            5.914
+          ]
+        }
+      ],
+      "bboxMin": [
+        -14.3,
+        -8.6,
+        9.3
+      ],
+      "bboxMax": [
+        14.3,
+        4.54,
+        -9.3
+      ]
+    },
+    "TT_Production": {
+      "slug": "production",
+      "modelUrl": "/models/production.glb",
+      "labels": [
+        {
+          "title": "WAR ROOM",
+          "subtitle": "Vận hành LiveOps",
+          "anchor": [
+            -0.019,
+            4.797,
+            -8.086
+          ]
+        },
+        {
+          "title": "RELEASE PLAN",
+          "subtitle": "Kế hoạch phát hành",
+          "anchor": [
+            9.981,
+            4.197,
+            -7.086
+          ]
+        },
+        {
+          "title": "SCRUM HUB",
+          "subtitle": "Quản lý tiến độ",
+          "anchor": [
+            -8.019,
+            3.597,
+            -6.086
+          ]
+        },
+        {
+          "title": "PRODUCER",
+          "subtitle": "Giám đốc sản xuất",
+          "anchor": [
+            -11.019,
+            3.397,
+            -1.086
+          ]
+        },
+        {
+          "title": "CỘNG ĐỒNG",
+          "subtitle": "Phản hồi người chơi",
+          "anchor": [
+            9.481,
+            2.597,
+            -0.086
+          ]
+        }
+      ],
+      "bboxMin": [
+        -14.3,
+        -8.6,
+        9.3
+      ],
+      "bboxMax": [
+        14.3,
+        4.6,
+        -9.3
+      ]
+    },
+    "TT_Medical": {
+      "slug": "medical",
+      "modelUrl": "/models/medical.glb",
+      "labels": [
+        {
+          "title": "TIẾP ĐÓN",
+          "subtitle": "Phân loại bệnh",
+          "anchor": [
+            -11.019,
+            3.797,
+            -3.686
+          ]
+        },
+        {
+          "title": "PHÒNG KHÁM",
+          "subtitle": "Bác sĩ tư vấn",
+          "anchor": [
+            -4.519,
+            3.797,
+            -7.086
+          ]
+        },
+        {
+          "title": "CẤP CỨU",
+          "subtitle": "Sơ cứu",
+          "anchor": [
+            1.981,
+            3.797,
+            -7.086
+          ]
+        },
+        {
+          "title": "LƯU BỆNH",
+          "subtitle": "Theo dõi",
+          "anchor": [
+            9.981,
+            3.397,
+            -7.086
+          ]
+        },
+        {
+          "title": "NHÀ THUỐC",
+          "subtitle": "Dược phẩm",
+          "anchor": [
+            11.981,
+            2.997,
+            0.914
+          ]
+        },
+        {
+          "title": "ĐIỀU DƯỠNG",
+          "subtitle": "Xét nghiệm",
+          "anchor": [
+            1.981,
+            2.397,
+            0.914
+          ]
+        },
+        {
+          "title": "VẬT LÝ TRỊ LIỆU",
+          "subtitle": "Phục hồi",
+          "anchor": [
+            -7.019,
+            1.597,
+            4.914
+          ]
+        }
+      ],
+      "bboxMin": [
+        -11,
+        -0.5,
+        -8
+      ],
+      "bboxMax": [
+        11,
+        2.9,
+        8
+      ]
+    },
+    "TT_Recreation": {
+      "slug": "recreation",
+      "modelUrl": "/models/recreation.glb",
+      "labels": [
+        {
+          "title": "VR SIMULATOR",
+          "subtitle": "Thực tế ảo",
+          "anchor": [
+            3.981,
+            3.797,
+            -6.086
+          ]
+        },
+        {
+          "title": "GOLF",
+          "subtitle": "Mô phỏng",
+          "anchor": [
+            9.781,
+            3.797,
+            -7.086
+          ]
+        },
+        {
+          "title": "ARCADE",
+          "subtitle": "Game thùng",
+          "anchor": [
+            -10.519,
+            3.497,
+            -7.686
+          ]
+        },
+        {
+          "title": "BIDA & BÓNG BÀN",
+          "subtitle": "Billiards",
+          "anchor": [
+            -2.019,
+            3.097,
+            -3.086
+          ]
+        },
+        {
+          "title": "MASSAGE",
+          "subtitle": "Thư giãn",
+          "anchor": [
+            9.981,
+            2.597,
+            4.414
+          ]
+        },
+        {
+          "title": "BAR & BOARD GAME",
+          "subtitle": "Giải khát",
+          "anchor": [
+            0.981,
+            2.397,
+            2.914
+          ]
+        }
+      ],
+      "bboxMin": [
+        -13,
+        -0.5,
+        -10
+      ],
+      "bboxMax": [
+        13,
+        3.8,
+        10
+      ]
+    },
+    "TT_WebStudio": {
+      "slug": "web-studio",
+      "modelUrl": "/models/web-studio.glb",
+      "labels": [],
+      "bboxMin": [
+        -13.6,
+        -0.55,
+        -9.1
+      ],
+      "bboxMax": [
+        13.6,
+        3.1,
+        10.0
+      ]
+    },
+    "TT_GameStudio": {
+      "slug": "web-studio",
+      "modelUrl": "/models/web-studio.glb",
+      "labels": [],
+      "bboxMin": [
+        -14.6,
+        -0.5,
+        -11.3
+      ],
+      "bboxMax": [
+        14.6,
+        2.9,
+        11.3
+      ]
+    },
+    "TT_Security": {
+      "slug": "medical",
+      "modelUrl": "/models/medical.glb",
+      "labels": [
+        {
+          "title": "TIẾP ĐÓN",
+          "subtitle": "Phân loại bệnh",
+          "anchor": [
+            -11.019,
+            3.797,
+            -3.686
+          ]
+        },
+        {
+          "title": "PHÒNG KHÁM",
+          "subtitle": "Bác sĩ tư vấn",
+          "anchor": [
+            -4.519,
+            3.797,
+            -7.086
+          ]
+        },
+        {
+          "title": "CẤP CỨU",
+          "subtitle": "Sơ cứu",
+          "anchor": [
+            1.981,
+            3.797,
+            -7.086
+          ]
+        },
+        {
+          "title": "LƯU BỆNH",
+          "subtitle": "Theo dõi",
+          "anchor": [
+            9.981,
+            3.397,
+            -7.086
+          ]
+        },
+        {
+          "title": "NHÀ THUỐC",
+          "subtitle": "Dược phẩm",
+          "anchor": [
+            11.981,
+            2.997,
+            0.914
+          ]
+        },
+        {
+          "title": "ĐIỀU DƯỠNG",
+          "subtitle": "Xét nghiệm",
+          "anchor": [
+            1.981,
+            2.397,
+            0.914
+          ]
+        },
+        {
+          "title": "VẬT LÝ TRỊ LIỆU",
+          "subtitle": "Phục hồi",
+          "anchor": [
+            -7.019,
+            1.597,
+            4.914
+          ]
+        }
+      ],
+      "bboxMin": [
+        -15.2,
+        -0.6,
+        -7.6
+      ],
+      "bboxMax": [
+        15.4,
+        3.2,
+        7.6
+      ]
+    }
+  }
+}
