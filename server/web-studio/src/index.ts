@@ -32,6 +32,12 @@ import {
   TTS_VOICES,
   warmUpCommonPhrases,
 } from './tools/ttsService.js';
+import {
+  getPayrollState,
+  paySalary,
+  resetPayrollCycle,
+  topUpTreasury,
+} from './tools/payrollStore.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(__dirname, '..', '..', '..');
@@ -459,6 +465,49 @@ app.get(
     res.send(result.buffer);
   })
 );
+
+app.get('/api/web-studio/payroll', (_req, res) => {
+  res.json({ ok: true, payroll: getPayrollState() });
+});
+
+app.post(
+  '/api/web-studio/payroll/pay',
+  wrap((req, res) => {
+    const body = z
+      .object({
+        department: DepartmentIdSchema.optional(),
+        payAll: z.boolean().optional(),
+        bonusVnd: z.coerce.number().min(0).max(200_000_000).optional(),
+        note: z.string().trim().max(120).optional(),
+      })
+      .parse(req.body);
+    const { state, entry } = paySalary(body);
+    wsHub.broadcastPayrollPaid({
+      departments: entry.departments,
+      employeeNames: entry.employeeNames,
+      baseTotalVnd: entry.baseTotalVnd,
+      bonusTotalVnd: entry.bonusTotalVnd,
+      totalVnd: entry.totalVnd,
+      note: entry.note,
+      timestamp: entry.timestamp,
+    });
+    res.json({ ok: true, payroll: state, entry });
+  })
+);
+
+app.post(
+  '/api/web-studio/payroll/topup',
+  wrap((req, res) => {
+    const body = z.object({ amountVnd: z.coerce.number().min(1_000_000).max(5_000_000_000).default(200_000_000) }).parse(req.body ?? {});
+    const state = topUpTreasury(body.amountVnd);
+    res.json({ ok: true, payroll: state });
+  })
+);
+
+app.post('/api/web-studio/payroll/reset-cycle', (_req, res) => {
+  const state = resetPayrollCycle();
+  res.json({ ok: true, payroll: state });
+});
 
 interface ViteLikeServer {
   middlewares: express.RequestHandler;

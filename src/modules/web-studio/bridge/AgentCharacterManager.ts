@@ -692,6 +692,33 @@ export class AgentCharacterManager {
     }
   }
 
+  public getAgentWorldPosition(deptId: DepartmentId): THREE.Vector3 | null {
+    const ch = this.characters.get(deptId);
+    return ch ? ch.position.clone() : null;
+  }
+
+  public triggerSalaryCelebration(depts: DepartmentId[], amountLabel: string): void {
+    for (const deptId of depts) {
+      const ch = this.characters.get(deptId);
+      if (!ch) continue;
+      ch.celebrateTimer = 4.6;
+      ch.behavior = 'seated_celebrate';
+      this.playClip(ch, ['wave', 'talk', 'sit_idle_rest', 'idle'], true, 1.15);
+
+      const oldBadge = ch.tagEl.querySelector('.ws-salary-badge');
+      if (oldBadge) oldBadge.remove();
+      const badge = document.createElement('span');
+      badge.className = 'ws-salary-badge';
+      badge.textContent = `💸 ${amountLabel}`;
+      ch.tagEl.appendChild(badge);
+      ch.tagEl.classList.add('ws-agent-tag--paid');
+      window.setTimeout(() => {
+        badge.remove();
+        ch.tagEl.classList.remove('ws-agent-tag--paid');
+      }, 4200);
+    }
+  }
+
   public getLoadedCount(): number {
     return this.characters.size;
   }

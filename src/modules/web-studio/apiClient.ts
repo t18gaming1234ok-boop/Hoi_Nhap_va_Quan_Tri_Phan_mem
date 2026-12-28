@@ -3,6 +3,8 @@ import type {
   DepartmentId,
   GateId,
   MaskedSecretsMap,
+  PayrollHistoryEntry,
+  PayrollState,
   ProjectArtifacts,
   ProjectRecord,
   ProviderId,
@@ -265,6 +267,30 @@ export const webStudioApi = {
 
   simulateDigitalTwin() {
     return requestJson<{ ok: boolean; started: boolean; projectId: string; projectTitle: string }>('/ws/simulate', {
+      method: 'POST',
+    });
+  },
+
+  getPayroll() {
+    return requestJson<{ ok: boolean; payroll: PayrollState }>('/payroll');
+  },
+
+  paySalary(payload: { department?: DepartmentId; payAll?: boolean; bonusVnd?: number; note?: string }) {
+    return requestJson<{ ok: boolean; payroll: PayrollState; entry: PayrollHistoryEntry }>('/payroll/pay', {
+      method: 'POST',
+      body: JSON.stringify(payload),
+    });
+  },
+
+  topUpPayroll(amountVnd = 200_000_000) {
+    return requestJson<{ ok: boolean; payroll: PayrollState }>('/payroll/topup', {
+      method: 'POST',
+      body: JSON.stringify({ amountVnd }),
+    });
+  },
+
+  resetPayrollCycle() {
+    return requestJson<{ ok: boolean; payroll: PayrollState }>('/payroll/reset-cycle', {
       method: 'POST',
     });
   },

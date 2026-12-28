@@ -13,6 +13,7 @@ import {
 } from '../types';
 import { buildRealtimeGreeting, type VoiceAudioEngine } from './voiceAudioEngine';
 import { TOTAL_VOICE_COMMANDS, ZONE_VOICE_TARGETS } from './voiceCommandCatalog';
+import { uiSoundEngine } from '../audio/uiSoundEngine';
 
 export interface VoiceRouterDeps {
   app: BlenderApp;
@@ -480,6 +481,59 @@ export class VoiceCommandRouter {
       const g = buildRealtimeGreeting();
       this.reply(g.spokenText, g.headline);
       return g.spokenText;
+    }
+
+    if (/(tat am thanh ui|tat hieu ung am thanh)/.test(n)) {
+      uiSoundEngine.setEnabled(false);
+      const msg = 'Đã tắt âm thanh hiệu ứng giao diện.';
+      this.reply(msg);
+      return msg;
+    }
+    if (/(bat am thanh ui|bat hieu ung am thanh)/.test(n)) {
+      uiSoundEngine.setEnabled(true);
+      const msg = 'Đã bật âm thanh hiệu ứng giao diện.';
+      this.reply(msg);
+      return msg;
+    }
+
+    // 4b. Payroll voice commands (real backend + 3D money burst + voice announcement)
+    if (/(mo bang luong|bang luong|quy luong|xem luong)/.test(n)) {
+      this.deps.openModal('payroll');
+      const msg = 'Đã mở bảng trả lương cho 7 nhân viên AI Web Studio.';
+      this.reply(msg);
+      return msg;
+    }
+    if (/(phat luong toan bo|tra luong toan bo|tra luong tat ca|phat luong ca 7|tra luong ca 7)/.test(n)) {
+      try {
+        await webStudioApi.paySalary({ payAll: true });
+        return 'Đang phát lương cho cả 7 phòng ban.';
+      } catch (err) {
+        const msg = `Không thể phát lương: ${err instanceof Error ? err.message : String(err)}`;
+        this.reply(msg);
+        return msg;
+      }
+    }
+    if (/(tra luong|phat luong)/.test(n)) {
+      const deptMap: Array<[RegExp, DepartmentId]> = [
+        [/(product|\bba\b)/, '01-product-ba'],
+        [/(ui|ux|brand)/, '02-uiux-brand'],
+        [/(frontend|front end|web 3d)/, '03-frontend-web3d'],
+        [/(backend|back end|database)/, '04-backend-db'],
+        [/(devops|dev ops|bao mat|security)/, '05-devops-security'],
+        [/(\bqa\b|kiem thu)/, '06-qa-automation'],
+        [/(seo|content|production|growth)/, '07-production-growth'],
+      ];
+      const hit = deptMap.find(([re]) => re.test(n));
+      if (hit) {
+        try {
+          await webStudioApi.paySalary({ department: hit[1] });
+          return 'Đã thực hiện lệnh trả lương.';
+        } catch (err) {
+          const msg = `Không thể trả lương: ${err instanceof Error ? err.message : String(err)}`;
+          this.reply(msg);
+          return msg;
+        }
+      }
     }
 
     // 5. Zalo Secretary Bot commands

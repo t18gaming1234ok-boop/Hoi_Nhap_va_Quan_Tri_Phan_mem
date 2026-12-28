@@ -179,6 +179,9 @@ export const VOICE_COMMAND_GROUPS: readonly VoiceCommandGroup[] = [
     icon: '✨',
     commands: [
       'Mở AI Web Studio',
+      'Mở bảng lương',
+      'Phát lương toàn bộ nhân viên',
+      'Trả lương phòng Frontend',
       'Mở phòng nghiệm thu',
       'Mở cây phiên bản',
       'Mở thùng rác',

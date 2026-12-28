@@ -25,4 +25,5 @@ Thumbs.db
 server/web-studio/node_modules/
 server/web-studio/data/secrets.json
 server/web-studio/data/zalo-secretary.json
+server/web-studio/data/payroll.json
 workspaces/web-studio/

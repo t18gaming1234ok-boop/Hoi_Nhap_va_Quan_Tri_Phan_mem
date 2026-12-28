@@ -58,6 +58,21 @@ export class WebStudio3DBridge {
     expiresAt: number;
   }> = [];
 
+  // 3D Synchronized Money Fountain for AI Agent payroll
+  private moneyGroup = new THREE.Group();
+  private moneyCoinGeo: THREE.CylinderGeometry;
+  private moneyBillGeo: THREE.PlaneGeometry;
+  private moneyCoinMat: THREE.MeshStandardMaterial;
+  private moneyBillMat: THREE.MeshStandardMaterial;
+  private moneyParticles: Array<{
+    mesh: THREE.Mesh;
+    vel: THREE.Vector3;
+    spin: THREE.Vector3;
+    age: number;
+    life: number;
+  }> = [];
+  private paidFlashUntil = new Map<DepartmentId, number>();
+
   private qaAlertLine: THREE.Line;
   private qaAlertMat: THREE.LineBasicMaterial;
   private ceoGroup = new THREE.Group();
@@ -87,6 +102,51 @@ export class WebStudio3DBridge {
 
     this.root.name = 'WebStudio_DigitalTwin_Bridge';
     this.root.add(this.transferGroup);
+    this.moneyGroup.name = 'WebStudio_Money_Fountain';
+    this.root.add(this.moneyGroup);
+
+    // Shared crisp geometries & CanvasTexture for 500K banknote + gold coin
+    this.moneyCoinGeo = new THREE.CylinderGeometry(0.11, 0.11, 0.028, 14);
+    this.moneyCoinMat = new THREE.MeshStandardMaterial({
+      color: 0xffd15c,
+      emissive: 0xb45309,
+      emissiveIntensity: 0.45,
+      metalness: 0.92,
+      roughness: 0.2,
+    });
+    this.moneyBillGeo = new THREE.PlaneGeometry(0.34, 0.16);
+    const billCanvas = document.createElement('canvas');
+    billCanvas.width = 256;
+    billCanvas.height = 120;
+    const bctx = billCanvas.getContext('2d');
+    if (bctx) {
+      const grad = bctx.createLinearGradient(0, 0, 256, 120);
+      grad.addColorStop(0, '#047857');
+      grad.addColorStop(0.5, '#10b981');
+      grad.addColorStop(1, '#065f46');
+      bctx.fillStyle = grad;
+      bctx.fillRect(0, 0, 256, 120);
+      bctx.strokeStyle = '#fde68a';
+      bctx.lineWidth = 6;
+      bctx.strokeRect(8, 8, 240, 104);
+      bctx.fillStyle = '#fef3c7';
+      bctx.font = 'bold 40px sans-serif';
+      bctx.textAlign = 'center';
+      bctx.textBaseline = 'middle';
+      bctx.fillText('500K ₫', 128, 52);
+      bctx.font = 'bold 18px sans-serif';
+      bctx.fillText('TT GROUP BANK', 128, 88);
+    }
+    const billTex = new THREE.CanvasTexture(billCanvas);
+    billTex.colorSpace = THREE.SRGBColorSpace;
+    this.moneyBillMat = new THREE.MeshStandardMaterial({
+      map: billTex,
+      emissive: 0x065f46,
+      emissiveIntensity: 0.35,
+      roughness: 0.42,
+      metalness: 0.1,
+      side: THREE.DoubleSide,
+    });
 
     // 7 Web Studio room floor rings + localized PointLights
     for (const deptId of DEPARTMENT_ORDER) {
@@ -207,6 +267,55 @@ export class WebStudio3DBridge {
     this.syncDom();
   }
 
+  public triggerMoneyBurst(depts: DepartmentId[], amountLabel: string): void {
+    const nowMs = performance.now();
+    const isAll = depts.length >= 4;
+    const perAgent = isAll ? 22 : 34;
+
+    this.characterManager.triggerSalaryCelebration(depts, amountLabel);
+
+    for (const deptId of depts) {
+      this.paidFlashUntil.set(deptId, nowMs + 4200);
+      const origin =
+        this.characterManager.getAgentWorldPosition(deptId) ??
+        new THREE.Vector3(...DEPARTMENT_META[deptId].anchor);
+      const spawnY = Math.max(1.25, origin.y + 1.35);
+
+      for (let i = 0; i < perAgent; i++) {
+        const isCoin = i % 2 === 0;
+        const mesh = new THREE.Mesh(
+          isCoin ? this.moneyCoinGeo : this.moneyBillGeo,
+          isCoin ? this.moneyCoinMat : this.moneyBillMat
+        );
+        const angle = Math.random() * Math.PI * 2;
+        const horiz = (isAll ? 0.9 : 0.7) + Math.random() * (isAll ? 1.9 : 1.7);
+        const up = 3.2 + Math.random() * 2.8;
+        mesh.position.set(
+          origin.x + (Math.random() - 0.5) * 0.45,
+          spawnY + Math.random() * 0.35,
+          origin.z + (Math.random() - 0.5) * 0.45
+        );
+        mesh.rotation.set(
+          Math.random() * Math.PI,
+          Math.random() * Math.PI,
+          Math.random() * Math.PI
+        );
+        this.moneyGroup.add(mesh);
+        this.moneyParticles.push({
+          mesh,
+          vel: new THREE.Vector3(Math.cos(angle) * horiz, up, Math.sin(angle) * horiz),
+          spin: new THREE.Vector3(
+            (Math.random() - 0.5) * 9,
+            (Math.random() - 0.5) * 11,
+            (Math.random() - 0.5) * 8
+          ),
+          age: 0,
+          life: 2.5 + Math.random() * 1.15,
+        });
+      }
+    }
+  }
+
   private spawnTransferBeam(fromDept: DepartmentId, toDept: DepartmentId): void {
     const a = this.rooms.get(fromDept);
     const b = this.rooms.get(toDept);
@@ -256,7 +365,17 @@ export class WebStudio3DBridge {
     // Animate 7 Web Studio rooms & Poly Molly AI Agent characters
     if (sceneKey === 'TT_WebStudio') {
       this.characterManager.update(dt, elapsed, this.app.getThreeContext().camera);
+      const nowMsLoop = performance.now();
       for (const [deptId, rv] of this.rooms.entries()) {
+        if ((this.paidFlashUntil.get(deptId) ?? 0) > nowMsLoop) {
+          const p = 0.5 + 0.5 * Math.sin(elapsed * 12.0);
+          rv.ringMat.color.setHex(0xfbbf24);
+          rv.ringMat.opacity = 0.55 + 0.45 * p;
+          rv.ring.scale.setScalar(1.18 + 0.42 * p);
+          rv.light.color.setHex(0xfbbf24);
+          rv.light.intensity = 4.2 + 2.8 * p;
+          continue;
+        }
         const ev = this.states.get(deptId);
         const st: AgentStatus = ev?.status ?? 'idle';
         const color = STATUS_HEX[st];
@@ -292,6 +411,33 @@ export class WebStudio3DBridge {
           rv.ring.scale.setScalar(1.0);
           rv.light.intensity = 0.0;
         }
+      }
+
+      // Physics update for 3D Money Fountain coins & banknotes
+      for (let i = this.moneyParticles.length - 1; i >= 0; i--) {
+        const p = this.moneyParticles[i];
+        p.age += dt;
+        if (p.age >= p.life) {
+          this.moneyGroup.remove(p.mesh);
+          this.moneyParticles.splice(i, 1);
+          continue;
+        }
+        p.vel.y -= 7.8 * dt;
+        p.vel.x *= Math.max(0.92, 1 - 0.55 * dt);
+        p.vel.z *= Math.max(0.92, 1 - 0.55 * dt);
+        p.mesh.position.addScaledVector(p.vel, dt);
+        if (p.mesh.position.y < 0.06) {
+          p.mesh.position.y = 0.06;
+          p.vel.y *= -0.32;
+          p.vel.x *= 0.65;
+          p.vel.z *= 0.65;
+        }
+        p.mesh.rotation.x += p.spin.x * dt;
+        p.mesh.rotation.y += p.spin.y * dt;
+        p.mesh.rotation.z += p.spin.z * dt;
+        const tRemain = Math.max(0, 1 - p.age / p.life);
+        const s = tRemain < 0.25 ? tRemain / 0.25 : 1.0;
+        p.mesh.scale.setScalar(Math.max(0.01, s));
       }
 
       // QA <-> Frontend flashing warning line
@@ -460,6 +606,13 @@ export class WebStudio3DBridge {
       (b.orb.material as THREE.Material).dispose();
     }
     this.activeBeams = [];
+    for (const p of this.moneyParticles) this.moneyGroup.remove(p.mesh);
+    this.moneyParticles = [];
+    this.moneyCoinGeo.dispose();
+    this.moneyCoinMat.dispose();
+    this.moneyBillGeo.dispose();
+    this.moneyBillMat.map?.dispose();
+    this.moneyBillMat.dispose();
     this.qaAlertLine.geometry.dispose();
     this.qaAlertMat.dispose();
 

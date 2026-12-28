@@ -2,6 +2,8 @@ import { webStudioApi } from '../apiClient';
 import { LiveMiniTwin } from './LiveMiniTwin';
 import { ModelSkillSettings } from './ModelSkillSettings';
 import { ZaloSecretaryPanel } from './ZaloSecretaryPanel';
+import { PayrollPanel } from './PayrollPanel';
+import { uiSoundEngine } from '../audio/uiSoundEngine';
 import {
   DEPARTMENT_META,
   DEPARTMENT_ORDER,
@@ -40,7 +42,7 @@ function kindIcon(kind: UploadedAssetMeta['kind']): string {
   return '🖼️';
 }
 
-export type ModalTab = 'command' | 'review' | 'versions' | 'trash' | 'settings' | 'zalo';
+export type ModalTab = 'command' | 'review' | 'versions' | 'trash' | 'payroll' | 'settings' | 'zalo';
 type ReviewSubTab = 'preview' | 'prd' | 'design' | 'backend' | 'qa' | 'logs';
 
 function normalizeBuildUrl(url: string | null | undefined): string {
@@ -75,6 +77,7 @@ export interface CeoCommandCenterOptions {
   onActiveGateChange: (gate: GateId | null) => void;
   onToast: (msg: string) => void;
   onClose: () => void;
+  onWatch3DMoney?: () => void;
 }
 
 export class CeoCommandCenter {
@@ -113,6 +116,8 @@ export class CeoCommandCenter {
   private miniTwin: LiveMiniTwin;
   private settingsPanel: ModelSkillSettings;
   private zaloPanel: ZaloSecretaryPanel;
+  private payrollPanel: PayrollPanel;
+  private unpaidCount = 7;
   private opts: CeoCommandCenterOptions;
 
   constructor(opts: CeoCommandCenterOptions) {
@@ -174,6 +179,17 @@ export class CeoCommandCenter {
 
     this.settingsPanel = new ModelSkillSettings(opts.onToast);
     this.zaloPanel = new ZaloSecretaryPanel(opts.onToast);
+    this.payrollPanel = new PayrollPanel({
+      onToast: opts.onToast,
+      onWatch3D: () => {
+        this.close();
+        opts.onWatch3DMoney?.();
+      },
+      onCountChange: (count) => {
+        this.unpaidCount = count;
+        this.renderTabs();
+      },
+    });
     this.renderTabs();
   }
 
@@ -198,6 +214,7 @@ export class CeoCommandCenter {
     }
     this.isOpen = true;
     this.el.style.display = 'flex';
+    uiSoundEngine.playModalOpen();
     this.renderTabs();
     void this.refreshAll();
   }
@@ -233,6 +250,7 @@ export class CeoCommandCenter {
   }
 
   public close(): void {
+    if (this.isOpen) uiSoundEngine.playModalClose();
     this.isOpen = false;
     this.el.style.display = 'none';
     this.opts.onClose();
@@ -286,6 +304,8 @@ export class CeoCommandCenter {
           await this.settingsPanel.load();
         } else if (this.activeTab === 'zalo') {
           await this.zaloPanel.load(false);
+        } else if (this.activeTab === 'payroll') {
+          await this.payrollPanel.load();
         }
       }
     } catch (err) {
@@ -302,6 +322,7 @@ export class CeoCommandCenter {
       { id: 'review', label: 'Nghiệm thu (3 Gates)', badge: gate ? GATE_BADGE_TEXT[gate] : undefined },
       { id: 'versions', label: 'Cây phiên bản' },
       { id: 'trash', label: 'Thùng rác & Asset', badge: trashedCount ? String(trashedCount) : undefined },
+      { id: 'payroll', label: 'Trả lương', badge: this.unpaidCount > 0 ? String(this.unpaidCount) : undefined },
       { id: 'settings', label: 'Model & Skills' },
       { id: 'zalo', label: 'Thư ký Zalo' },
     ];
@@ -325,6 +346,9 @@ export class CeoCommandCenter {
           this.zaloPanel.setProjects(this.projects);
           void this.zaloPanel.load(false);
         }
+        if (this.activeTab === 'payroll') {
+          void this.payrollPanel.load();
+        }
       });
     });
   }
@@ -335,7 +359,10 @@ export class CeoCommandCenter {
     else if (this.activeTab === 'review') this.renderReviewTab();
     else if (this.activeTab === 'versions') this.renderVersionsTab();
     else if (this.activeTab === 'trash') this.renderTrashTab();
-    else if (this.activeTab === 'zalo') {
+    else if (this.activeTab === 'payroll') {
+      this.bodyEl.appendChild(this.payrollPanel.el);
+      void this.payrollPanel.load();
+    } else if (this.activeTab === 'zalo') {
       this.zaloPanel.setProjects(this.projects);
       this.bodyEl.appendChild(this.zaloPanel.el);
       void this.zaloPanel.load(false);

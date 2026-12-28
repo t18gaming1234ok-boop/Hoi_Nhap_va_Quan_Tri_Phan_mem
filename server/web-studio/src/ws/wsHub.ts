@@ -195,6 +195,21 @@ export class WsHub {
     }
   }
 
+  public broadcastPayrollPaid(payload: {
+    departments: DepartmentId[];
+    employeeNames: string[];
+    baseTotalVnd: number;
+    bonusTotalVnd: number;
+    totalVnd: number;
+    note: string;
+    timestamp: string;
+  }): void {
+    const msg = JSON.stringify({ type: 'payroll_paid', payload });
+    for (const client of this.wss.clients) {
+      if (client.readyState === WebSocket.OPEN) client.send(msg);
+    }
+  }
+
   public getSnapshot(): WsEvent[] {
     return Array.from(this.latestByDept.values());
   }

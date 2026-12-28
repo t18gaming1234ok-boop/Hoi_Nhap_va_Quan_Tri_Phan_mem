@@ -1,4 +1,5 @@
 import { buildRealtimeGreeting, type VoiceAudioEngine } from './voiceAudioEngine';
+import { uiSoundEngine } from '../audio/uiSoundEngine';
 import { TOTAL_VOICE_COMMANDS, VOICE_COMMAND_GROUPS } from './voiceCommandCatalog';
 import type { ListenState, VoiceCommandRouter } from './voiceCommandRouter';
 import type { VoiceProfile, VoiceSettings } from './voiceTypes';
@@ -162,7 +163,16 @@ export class VoiceControlPanel {
     const tNarrate = mkToggle('autoNarrateStudio', 'Tự báo cáo 7 phòng Web Studio');
     const tGreet = mkToggle('greetingEnabled', 'Chào theo thời gian thực khi mở web');
     const tCont = mkToggle('continuousListen', 'Nghe liên tục (rảnh tay)');
-    toggles.append(tEnabled.lbl, tNarrate.lbl, tGreet.lbl, tCont.lbl);
+    const sfxLbl = document.createElement('label');
+    sfxLbl.className = 'ws-voice-toggle';
+    const sfxCb = document.createElement('input');
+    sfxCb.type = 'checkbox';
+    sfxCb.checked = uiSoundEngine.isEnabled();
+    sfxCb.addEventListener('change', () => uiSoundEngine.setEnabled(sfxCb.checked));
+    const sfxTxt = document.createElement('span');
+    sfxTxt.textContent = 'Âm thanh & hiệu ứng tương tác UI';
+    sfxLbl.append(sfxCb, sfxTxt);
+    toggles.append(tEnabled.lbl, tNarrate.lbl, tGreet.lbl, tCont.lbl, sfxLbl);
     this.settingsPane.appendChild(toggles);
 
     // Sliders: Speed + Volume
@@ -325,6 +335,9 @@ export class VoiceControlPanel {
       this.audio.onAnySpeak(() => {
         // Cancel any armed first-gesture boot greeting the moment any voice action fires
         this.disarmFirstGestureGreeting();
+      }),
+      uiSoundEngine.onChange((en) => {
+        sfxCb.checked = en;
       })
     );
   }

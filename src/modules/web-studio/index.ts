@@ -10,6 +10,7 @@ import { VoiceAudioEngine } from './voice/voiceAudioEngine';
 import { VoiceCommandRouter } from './voice/voiceCommandRouter';
 import { WebStudioNarrator } from './voice/webStudioNarrator';
 import { VoiceControlPanel } from './voice/VoiceControlPanel';
+import { launchScreenMoneyBurst, uiSoundEngine } from './audio/uiSoundEngine';
 
 export interface WebStudioModuleHandle {
   dispose: () => void;
@@ -80,8 +81,15 @@ export function mountWebStudioModule(app: BlenderApp): WebStudioModuleHandle {
     onActiveGateChange: syncGateChips,
     onToast: showToast,
     onClose: () => {},
+    onWatch3DMoney: () => {
+      void app.switchScene('TT_WebStudio');
+      showToast('🎥 Đang chuyển tới Khu Web Studio — sẵn sàng xem bắn tiền 3D!');
+    },
   });
   root.appendChild(modal.el);
+
+  // Attach global non-destructive Liquid Glass UI SFX + button ripples across the entire app
+  uiSoundEngine.attachGlobalUiSounds(app);
 
   const openReviewForGate = () => {
     modal.open('review', true);
@@ -162,6 +170,26 @@ export function mountWebStudioModule(app: BlenderApp): WebStudioModuleHandle {
   const offProj = ws.onProjectsChanged(() => {
     void modal.handleRemoteProjectsChanged();
   });
+  const offPayroll = ws.onPayrollPaid((ev) => {
+    const isAll = ev.departments.length >= 4;
+    const totalMil = (ev.totalVnd / 1_000_000).toFixed(ev.totalVnd % 1_000_000 === 0 ? 0 : 1);
+    const perLabel = isAll
+      ? `+${Math.round(ev.totalVnd / ev.departments.length / 1_000_000)}tr`
+      : `+${totalMil}tr`;
+
+    // 1. Synchronized Ka-Ching + coin shower SFX
+    uiSoundEngine.playCashShower(isAll ? 'all' : 'single');
+    // 2. Screen confetti burst (visible when modal is open or on any scene)
+    launchScreenMoneyBurst(isAll ? 54 : 30);
+    // 3. Real 3D Money Fountain + Poly Molly celebration animations on paid rooms
+    bridge.triggerMoneyBurst(ev.departments, perLabel);
+    // 4. Urgent Vietnamese voice announcement
+    const speech = isAll
+      ? `Ting ting! Giám đốc Thành vừa phát lương cho cả ${ev.departments.length} phòng ban, tổng cộng ${totalMil} triệu đồng! Chúc đội ngũ AI Web Studio làm việc thật bùng nổ!`
+      : `Ting ting! Đã chuyển khoản lương cho ${ev.employeeNames[0]}, số tiền ${totalMil} triệu đồng!`;
+    showToast(`💸 ${speech}`);
+    void voiceAudio.speak(speech, { priority: 'urgent', force: true });
+  });
   ws.connect();
 
   // Trigger real-time greeting smoothly after initial HUD paints
@@ -203,6 +231,8 @@ export function mountWebStudioModule(app: BlenderApp): WebStudioModuleHandle {
       offConn();
       offEv();
       offProj();
+      offPayroll();
+      uiSoundEngine.dispose();
       voicePanel.dispose();
       narrator.dispose();
       voiceRouter.dispose();

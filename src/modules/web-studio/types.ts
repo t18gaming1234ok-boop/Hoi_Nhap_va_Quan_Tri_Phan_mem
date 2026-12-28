@@ -479,3 +479,46 @@ export interface ZaloStatusResponse {
   };
   reportPreview: string;
 }
+
+export interface PayrollEmployee {
+  department: DepartmentId;
+  name: string;
+  title: string;
+  avatarEmoji: string;
+  accent: string;
+  baseSalaryVnd: number;
+  paidThisCycle: boolean;
+  lastPaidAt: string | null;
+  lastBonusVnd: number;
+  totalReceivedVnd: number;
+  payCount: number;
+}
+
+export interface PayrollHistoryEntry {
+  id: string;
+  departments: DepartmentId[];
+  employeeNames: string[];
+  baseTotalVnd: number;
+  bonusTotalVnd: number;
+  totalVnd: number;
+  note: string;
+  timestamp: string;
+}
+
+export interface PayrollState {
+  cycleLabel: string;
+  treasuryVnd: number;
+  totalDisbursedVnd: number;
+  employees: PayrollEmployee[];
+  history: PayrollHistoryEntry[];
+}
+
+export interface PayrollPaidEvent {
+  departments: DepartmentId[];
+  employeeNames: string[];
+  baseTotalVnd: number;
+  bonusTotalVnd: number;
+  totalVnd: number;
+  note: string;
+  timestamp: string;
+}

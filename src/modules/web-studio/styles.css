@@ -1236,3 +1236,374 @@
   font-size: 11.5px;
   color: #64748b;
 }
+
+/* ===================== GLOBAL UI RIPPLE & POLISH ===================== */
+.ws-ui-ripple {
+  position: absolute;
+  border-radius: 999px;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(246, 207, 127, 0.55) 0%, rgba(255, 255, 255, 0.2) 55%, rgba(255, 255, 255, 0) 75%);
+  transform: scale(0);
+  opacity: 0.9;
+  animation: ws-ripple-anim 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  z-index: 2;
+}
+
+@keyframes ws-ripple-anim {
+  to {
+    transform: scale(1.1);
+    opacity: 0;
+  }
+}
+
+.ws-modal {
+  animation: ws-modal-rise 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes ws-modal-rise {
+  from { opacity: 0; transform: translateY(14px) scale(0.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.ws-pill,
+.ws-btn,
+.ws-tab,
+.ws-voice-chip {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+}
+
+.ws-pill:active,
+.ws-btn:active,
+.ws-voice-chip:active {
+  transform: scale(0.965);
+}
+
+/* ===================== PAYROLL DASHBOARD (LIQUID GLASS + GOLD) ===================== */
+.ws-pay-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ws-pay-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 18px 20px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(254, 243, 199, 0.92) 0%, rgba(255, 255, 255, 0.92) 55%, rgba(236, 253, 245, 0.88) 100%);
+  border: 1px solid rgba(212, 162, 76, 0.52);
+  box-shadow: 0 12px 30px rgba(15, 35, 61, 0.08), inset 0 1px 0 #fff;
+}
+
+.ws-pay-label {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: #92400e;
+}
+
+.ws-pay-amount {
+  font-size: 30px;
+  font-weight: 900;
+  color: #0f233d;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  margin-top: 2px;
+}
+
+.ws-pay-sub {
+  font-size: 12px;
+  color: #475569;
+  margin-top: 4px;
+}
+
+.ws-pay-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ws-pay-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(15, 35, 61, 0.08);
+}
+
+.ws-pay-bonus {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ws-pay-bonus-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #334155;
+}
+
+.ws-pay-bonus-chips {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.ws-pay-chip {
+  appearance: none;
+  border: 1px solid rgba(15, 35, 61, 0.12);
+  background: rgba(255, 255, 255, 0.88);
+  color: #334155;
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ws-pay-chip.is-active {
+  background: linear-gradient(135deg, #f6cf7f 0%, #e8b85c 100%);
+  border-color: rgba(180, 130, 32, 0.55);
+  color: #2b1d04;
+}
+
+.ws-pay-all-btn {
+  padding: 9px 16px;
+  font-size: 12.5px;
+  font-weight: 800;
+}
+
+.ws-pay-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(248px, 1fr));
+  gap: 12px;
+}
+
+.ws-pay-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 13px 14px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(15, 35, 61, 0.09);
+  box-shadow: 0 8px 20px rgba(15, 35, 61, 0.06);
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.ws-pay-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(15, 35, 61, 0.11);
+  border-color: var(--emp-accent, #d4a24c);
+}
+
+.ws-pay-card.is-paid {
+  border-color: rgba(16, 185, 129, 0.42);
+  background: linear-gradient(180deg, rgba(236, 253, 245, 0.72) 0%, rgba(255, 255, 255, 0.92) 100%);
+}
+
+.ws-pay-card__top {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.ws-pay-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 19px;
+  background: rgba(241, 245, 249, 0.95);
+  border: 1px solid rgba(15, 35, 61, 0.08);
+  flex-shrink: 0;
+}
+
+.ws-pay-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.ws-pay-name {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: #0f233d;
+}
+
+.ws-pay-role {
+  font-size: 11px;
+  color: #64748b;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ws-pay-badge {
+  font-size: 10px;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(245, 158, 11, 0.18);
+  color: #92400e;
+  white-space: nowrap;
+}
+
+.ws-pay-badge.is-paid {
+  background: rgba(16, 185, 129, 0.18);
+  color: #047857;
+}
+
+.ws-pay-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: rgba(241, 245, 249, 0.65);
+}
+
+.ws-pay-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.ws-pay-stats span {
+  font-size: 10px;
+  color: #64748b;
+}
+
+.ws-pay-stats b {
+  font-size: 11.5px;
+  color: #0f233d;
+}
+
+.ws-pay-btn {
+  width: 100%;
+  justify-content: center;
+}
+
+.ws-pay-history {
+  padding: 13px 15px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(15, 35, 61, 0.08);
+}
+
+.ws-pay-section-title {
+  font-size: 12px;
+  font-weight: 800;
+  color: #0f233d;
+  margin-bottom: 8px;
+}
+
+.ws-pay-history-empty {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.ws-pay-history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ws-pay-history-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 10px;
+  border-radius: 10px;
+  background: rgba(248, 250, 252, 0.9);
+  font-size: 12px;
+}
+
+.ws-pay-history-meta {
+  display: block;
+  font-size: 10.5px;
+  color: #64748b;
+}
+
+.ws-pay-history-amt {
+  font-weight: 800;
+  color: #059669;
+  white-space: nowrap;
+}
+
+/* ===================== 2D & 3D MONEY CELEBRATION ===================== */
+.ws-money-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  overflow: hidden;
+}
+
+.ws-money-particle {
+  position: fixed;
+  bottom: 18%;
+  transform: translate3d(0, 0, 0) rotate(0deg);
+  opacity: 0;
+  will-change: transform, opacity;
+  animation-name: ws-money-fly;
+  animation-timing-function: cubic-bezier(0.16, 0.84, 0.44, 1);
+  animation-fill-mode: forwards;
+  filter: drop-shadow(0 4px 10px rgba(180, 83, 9, 0.25));
+}
+
+@keyframes ws-money-fly {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 20px, 0) scale(0.6) rotate(0deg);
+  }
+  12% {
+    opacity: 1;
+  }
+  58% {
+    opacity: 1;
+    transform: translate3d(var(--ws-dx), var(--ws-dy), 0) scale(1.15) rotate(var(--ws-rot));
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(calc(var(--ws-dx) * 1.15), calc(var(--ws-dy) + 320px), 0) scale(0.85) rotate(calc(var(--ws-rot) * 1.4));
+  }
+}
+
+.ws-agent-tag--paid {
+  border-color: rgba(245, 158, 11, 0.95) !important;
+  box-shadow: 0 0 0 4px rgba(251, 191, 36, 0.35), 0 10px 24px rgba(180, 83, 9, 0.24) !important;
+}
+
+.ws-salary-badge {
+  margin-left: 5px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+  color: #2b1d04;
+  font-size: 9.5px;
+  font-weight: 900;
+  white-space: nowrap;
+  animation: ws-modal-rise 0.25s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ws-ui-ripple,
+  .ws-money-layer {
+    display: none !important;
+  }
+  .ws-modal {
+    animation: none;
+  }
+}

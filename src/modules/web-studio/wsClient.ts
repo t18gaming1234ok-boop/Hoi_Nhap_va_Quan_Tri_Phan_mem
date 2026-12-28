@@ -1,14 +1,16 @@
-import type { DepartmentId, WsEvent } from './types';
+import type { DepartmentId, PayrollPaidEvent, WsEvent } from './types';
 
 export type WsListener = (event: WsEvent) => void;
 export type ConnectionListener = (connected: boolean) => void;
 export type ProjectsChangedListener = (projectId: string | null) => void;
+export type PayrollPaidListener = (event: PayrollPaidEvent) => void;
 
 export class WebStudioWsClient {
   private socket: WebSocket | null = null;
   private listeners = new Set<WsListener>();
   private connListeners = new Set<ConnectionListener>();
   private projectListeners = new Set<ProjectsChangedListener>();
+  private payrollListeners = new Set<PayrollPaidListener>();
   private latestByDept = new Map<DepartmentId, WsEvent>();
   private reconnectTimer: number | null = null;
   private heartbeatTimer: number | null = null;
@@ -36,6 +38,7 @@ export class WebStudioWsClient {
             agents?: WsEvent[];
             event?: WsEvent;
             projectId?: string | null;
+            payload?: PayrollPaidEvent;
           } & Partial<WsEvent>;
 
           if (parsed.type === 'pong') return;
@@ -49,6 +52,10 @@ export class WebStudioWsClient {
           }
           if (parsed.type === 'projects_changed') {
             for (const cb of this.projectListeners) cb(parsed.projectId ?? null);
+            return;
+          }
+          if (parsed.type === 'payroll_paid' && parsed.payload) {
+            for (const cb of this.payrollListeners) cb(parsed.payload);
             return;
           }
           if (parsed.department && parsed.status) {
@@ -132,6 +139,11 @@ export class WebStudioWsClient {
     return () => this.projectListeners.delete(cb);
   }
 
+  public onPayrollPaid(cb: PayrollPaidListener): () => void {
+    this.payrollListeners.add(cb);
+    return () => this.payrollListeners.delete(cb);
+  }
+
   public dispose(): void {
     this.disposed = true;
     this.stopHeartbeat();
@@ -146,5 +158,6 @@ export class WebStudioWsClient {
     this.listeners.clear();
     this.connListeners.clear();
     this.projectListeners.clear();
+    this.payrollListeners.clear();
   }
 }
