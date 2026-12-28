@@ -1,0 +1,1125 @@
+[
+  {
+    "department": "TT_Medical",
+    "agent": "BS. Minh Quân",
+    "rawFile": "med-01-doctor.glb",
+    "outFile": "med-01-doctor.glb",
+    "rawBytes": 1041852,
+    "outBytes": 409916,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 3716,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.3882,
+        0.38
+      ],
+      "y": [
+        -0.1895,
+        0.1991
+      ],
+      "z": [
+        -0.0,
+        1.7639
+      ],
+      "height": 1.7639
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.5,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 8,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 14,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  },
+  {
+    "department": "TT_Medical",
+    "agent": "BS. Lan Anh",
+    "rawFile": "med-02-doctor-f.glb",
+    "outFile": "med-02-doctor-f.glb",
+    "rawBytes": 1055668,
+    "outBytes": 412800,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 3802,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.3376,
+        0.3298
+      ],
+      "y": [
+        -0.1841,
+        0.2008
+      ],
+      "z": [
+        -0.0,
+        1.6648
+      ],
+      "height": 1.6648
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.5,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 8,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 14,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  },
+  {
+    "department": "TT_Medical",
+    "agent": "ĐD. Thu Hà",
+    "rawFile": "med-03-nurse.glb",
+    "outFile": "med-03-nurse.glb",
+    "rawBytes": 1287980,
+    "outBytes": 432928,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 2408,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.3022,
+        0.2929
+      ],
+      "y": [
+        -0.15,
+        0.1823
+      ],
+      "z": [
+        -0.0,
+        1.6251
+      ],
+      "height": 1.6251
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.85,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_down",
+      "sit_drink",
+      "stand_up",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 23,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 16,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_down",
+      "sit_drink",
+      "stand_up",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  },
+  {
+    "department": "TT_Medical",
+    "agent": "KTV. Đức Huy",
+    "rawFile": "med-04-lab.glb",
+    "outFile": "med-04-lab.glb",
+    "rawBytes": 977068,
+    "outBytes": 398668,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 3312,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.3663,
+        0.3583
+      ],
+      "y": [
+        -0.1637,
+        0.1907
+      ],
+      "z": [
+        -0.0,
+        1.7242
+      ],
+      "height": 1.7242
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.85,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 8,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 14,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  },
+  {
+    "department": "TT_Medical",
+    "agent": "Khách khám",
+    "rawFile": "med-05-patient.glb",
+    "outFile": "med-05-patient.glb",
+    "rawBytes": 977248,
+    "outBytes": 391876,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 3042,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.3006,
+        0.2912
+      ],
+      "y": [
+        -0.1502,
+        0.1419
+      ],
+      "z": [
+        -0.0,
+        1.635
+      ],
+      "height": 1.635
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.85,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 11,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 14,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  },
+  {
+    "department": "TT_Recreation",
+    "agent": "Esports Pro",
+    "rawFile": "rec-01-gamer.glb",
+    "outFile": "rec-01-gamer.glb",
+    "rawBytes": 1365248,
+    "outBytes": 442064,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 2876,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.347,
+        0.3389
+      ],
+      "y": [
+        -0.169,
+        0.1861
+      ],
+      "z": [
+        -0.0,
+        1.7776
+      ],
+      "height": 1.7776
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.85,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_down",
+      "sit_drink",
+      "stand_up",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 23,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 16,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_down",
+      "sit_drink",
+      "stand_up",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  },
+  {
+    "department": "TT_Recreation",
+    "agent": "Game thủ Linh",
+    "rawFile": "rec-02-gamer-f.glb",
+    "outFile": "rec-02-gamer-f.glb",
+    "rawBytes": 1392428,
+    "outBytes": 446808,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 3076,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.3062,
+        0.2986
+      ],
+      "y": [
+        -0.1493,
+        0.1816
+      ],
+      "z": [
+        -0.0,
+        1.6564
+      ],
+      "height": 1.6564
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.85,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_down",
+      "sit_drink",
+      "stand_up",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 23,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 16,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_down",
+      "sit_drink",
+      "stand_up",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  },
+  {
+    "department": "TT_Recreation",
+    "agent": "Khang VR",
+    "rawFile": "rec-03-arcade.glb",
+    "outFile": "rec-03-arcade.glb",
+    "rawBytes": 1391520,
+    "outBytes": 449096,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 3052,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.3518,
+        0.3441
+      ],
+      "y": [
+        -0.1751,
+        0.164
+      ],
+      "z": [
+        -0.0,
+        1.7357
+      ],
+      "height": 1.7357
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.85,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_down",
+      "sit_drink",
+      "stand_up",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 23,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 16,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_down",
+      "sit_drink",
+      "stand_up",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  },
+  {
+    "department": "TT_Recreation",
+    "agent": "VĐV Mai Chi",
+    "rawFile": "rec-04-athlete.glb",
+    "outFile": "rec-04-athlete.glb",
+    "rawBytes": 1296192,
+    "outBytes": 432936,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 2446,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.3188,
+        0.309
+      ],
+      "y": [
+        -0.1583,
+        0.2072
+      ],
+      "z": [
+        -0.0,
+        1.7143
+      ],
+      "height": 1.7143
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.85,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_down",
+      "sit_drink",
+      "stand_up",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 23,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 16,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_down",
+      "sit_drink",
+      "stand_up",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  },
+  {
+    "department": "TT_Recreation",
+    "agent": "Bartender Nam",
+    "rawFile": "rec-05-bartender.glb",
+    "outFile": "rec-05-bartender.glb",
+    "rawBytes": 1433052,
+    "outBytes": 456796,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 3324,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.3624,
+        0.3522
+      ],
+      "y": [
+        -0.1683,
+        0.1477
+      ],
+      "z": [
+        -0.0,
+        1.7638
+      ],
+      "height": 1.7639
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.85,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_down",
+      "sit_drink",
+      "stand_up",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 23,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 16,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_down",
+      "sit_drink",
+      "stand_up",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  },
+  {
+    "department": "TT_Lobby",
+    "agent": "Lễ tân Ngọc",
+    "rawFile": "lob-01-reception.glb",
+    "outFile": "lob-01-reception.glb",
+    "rawBytes": 1159340,
+    "outBytes": 404020,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 3480,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.3287,
+        0.3194
+      ],
+      "y": [
+        -0.1697,
+        0.1842
+      ],
+      "z": [
+        -0.0,
+        1.6449
+      ],
+      "height": 1.6449
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.85,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 14,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 14,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  },
+  {
+    "department": "TT_Lobby",
+    "agent": "Concierge Tuấn",
+    "rawFile": "lob-02-concierge.glb",
+    "outFile": "lob-02-concierge.glb",
+    "rawBytes": 1151700,
+    "outBytes": 403972,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 3476,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.4115,
+        0.401
+      ],
+      "y": [
+        -0.2763,
+        0.1707
+      ],
+      "z": [
+        -0.0,
+        1.7837
+      ],
+      "height": 1.7837
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.85,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 14,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 14,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  },
+  {
+    "department": "TT_Lobby",
+    "agent": "An ninh Hải",
+    "rawFile": "lob-03-security.glb",
+    "outFile": "lob-03-security.glb",
+    "rawBytes": 1337452,
+    "outBytes": 441160,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 2754,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.36,
+        0.3498
+      ],
+      "y": [
+        -0.1713,
+        0.1646
+      ],
+      "z": [
+        -0.0,
+        1.7638
+      ],
+      "height": 1.7639
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.85,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_down",
+      "sit_drink",
+      "stand_up",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 23,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 16,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_down",
+      "sit_drink",
+      "stand_up",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  },
+  {
+    "department": "TT_Lobby",
+    "agent": "Barista Vy",
+    "rawFile": "lob-04-barista.glb",
+    "outFile": "lob-04-barista.glb",
+    "rawBytes": 1032596,
+    "outBytes": 394976,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 3078,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.288,
+        0.279
+      ],
+      "y": [
+        -0.1449,
+        0.1902
+      ],
+      "z": [
+        -0.0,
+        1.5855
+      ],
+      "height": 1.5855
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.85,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 12,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 14,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  },
+  {
+    "department": "TT_Lobby",
+    "agent": "Khách VIP",
+    "rawFile": "lob-05-vip.glb",
+    "outFile": "lob-05-vip.glb",
+    "rawBytes": 1233184,
+    "outBytes": 421356,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 27,
+    "meshCount": 22,
+    "totalTris": 3604,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.8279,
+        0.3726
+      ],
+      "y": [
+        -0.2301,
+        0.2143
+      ],
+      "z": [
+        -0.0,
+        1.7738
+      ],
+      "height": 1.7738
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.85,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 15,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 14,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  }
+]

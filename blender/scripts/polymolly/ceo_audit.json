@@ -1,0 +1,371 @@
+[
+  {
+    "department": "TT_CEO_Thanh",
+    "agent": "Giám đốc Thành",
+    "rawFile": "ceo-01-thanh.glb",
+    "outFile": "ceo-01-thanh.glb",
+    "rawBytes": 1179288,
+    "outBytes": 404692,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 3692,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.4049,
+        0.3961
+      ],
+      "y": [
+        -0.1984,
+        0.1717
+      ],
+      "z": [
+        -0.0,
+        1.7837
+      ],
+      "height": 1.7837
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.85,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 14,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 14,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  },
+  {
+    "department": "TT_CEO_Thanh",
+    "agent": "Thư ký Khánh Linh",
+    "rawFile": "ceo-02-secretary.glb",
+    "outFile": "ceo-02-secretary.glb",
+    "rawBytes": 1155696,
+    "outBytes": 404132,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 3460,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.3151,
+        0.3061
+      ],
+      "y": [
+        -0.1626,
+        0.1458
+      ],
+      "z": [
+        -0.0,
+        1.5855
+      ],
+      "height": 1.5855
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.85,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 14,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 14,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  },
+  {
+    "department": "TT_CEO_Thanh",
+    "agent": "Cố vấn Hoàng Nam",
+    "rawFile": "ceo-03-advisor.glb",
+    "outFile": "ceo-03-advisor.glb",
+    "rawBytes": 1144256,
+    "outBytes": 401840,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 3400,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.3871,
+        0.3767
+      ],
+      "y": [
+        -0.1826,
+        0.1672
+      ],
+      "z": [
+        -0.0,
+        1.7936
+      ],
+      "height": 1.7936
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.85,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 14,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 14,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  },
+  {
+    "department": "TT_CEO_Thanh",
+    "agent": "Quản gia Minh Tuấn",
+    "rawFile": "ceo-04-bartender.glb",
+    "outFile": "ceo-04-bartender.glb",
+    "rawBytes": 1433052,
+    "outBytes": 456796,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 3324,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.3624,
+        0.3522
+      ],
+      "y": [
+        -0.1683,
+        0.1477
+      ],
+      "z": [
+        -0.0,
+        1.7638
+      ],
+      "height": 1.7639
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.85,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_down",
+      "sit_drink",
+      "stand_up",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 23,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 16,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_down",
+      "sit_drink",
+      "stand_up",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  },
+  {
+    "department": "TT_CEO_Thanh",
+    "agent": "Đối tác VIP",
+    "rawFile": "ceo-05-partner.glb",
+    "outFile": "ceo-05-partner.glb",
+    "rawBytes": 1208308,
+    "outBytes": 410208,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 3746,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.3345,
+        0.325
+      ],
+      "y": [
+        -0.1909,
+        0.1943
+      ],
+      "z": [
+        -0.0,
+        1.7003
+      ],
+      "height": 1.7003
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.85,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 14,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 14,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  }
+]

@@ -1,0 +1,111 @@
+{
+  "globalPreset": "high",
+  "defaultBudgetUsd": 3,
+  "departments": {
+    "01-product-ba": {
+      "department": "01-product-ba",
+      "tier": "high",
+      "provider": "antigravity",
+      "modelId": "antigravity-pro",
+      "fallbackModelId": "gemini-3-flash-preview",
+      "temperature": 0.5,
+      "maxTokens": 16384,
+      "customBaseUrl": "",
+      "enabledSkillIds": [
+        "01-product-ba-free",
+        "01-product-ba-medium",
+        "01-product-ba-high"
+      ]
+    },
+    "02-uiux-brand": {
+      "department": "02-uiux-brand",
+      "tier": "high",
+      "provider": "antigravity",
+      "modelId": "antigravity-banana",
+      "fallbackModelId": "gemini-nano-banana-3",
+      "temperature": 0.45,
+      "maxTokens": 16384,
+      "customBaseUrl": "",
+      "enabledSkillIds": [
+        "02-uiux-brand-free",
+        "02-uiux-brand-medium",
+        "02-uiux-brand-high"
+      ]
+    },
+    "03-frontend-web3d": {
+      "department": "03-frontend-web3d",
+      "tier": "high",
+      "provider": "antigravity",
+      "modelId": "antigravity-pro",
+      "fallbackModelId": "gemini-3-flash-preview",
+      "temperature": 0.5,
+      "maxTokens": 16384,
+      "customBaseUrl": "",
+      "enabledSkillIds": [
+        "03-frontend-web3d-free",
+        "03-frontend-web3d-medium",
+        "03-frontend-web3d-high"
+      ]
+    },
+    "04-backend-db": {
+      "department": "04-backend-db",
+      "tier": "high",
+      "provider": "antigravity",
+      "modelId": "antigravity-pro",
+      "fallbackModelId": "gemini-3-flash-preview",
+      "temperature": 0.5,
+      "maxTokens": 16384,
+      "customBaseUrl": "",
+      "enabledSkillIds": [
+        "04-backend-db-free",
+        "04-backend-db-medium",
+        "04-backend-db-high"
+      ]
+    },
+    "05-devops-security": {
+      "department": "05-devops-security",
+      "tier": "high",
+      "provider": "antigravity",
+      "modelId": "antigravity-pro",
+      "fallbackModelId": "gemini-3-flash-preview",
+      "temperature": 0.3,
+      "maxTokens": 8192,
+      "customBaseUrl": "",
+      "enabledSkillIds": [
+        "05-devops-security-free",
+        "05-devops-security-medium",
+        "05-devops-security-high"
+      ]
+    },
+    "06-qa-automation": {
+      "department": "06-qa-automation",
+      "tier": "high",
+      "provider": "antigravity",
+      "modelId": "antigravity-pro",
+      "fallbackModelId": "gemini-3-flash-preview",
+      "temperature": 0.3,
+      "maxTokens": 8192,
+      "customBaseUrl": "",
+      "enabledSkillIds": [
+        "06-qa-automation-free",
+        "06-qa-automation-medium",
+        "06-qa-automation-high"
+      ]
+    },
+    "07-production-growth": {
+      "department": "07-production-growth",
+      "tier": "high",
+      "provider": "antigravity",
+      "modelId": "antigravity-pro",
+      "fallbackModelId": "gemini-3-flash-preview",
+      "temperature": 0.3,
+      "maxTokens": 8192,
+      "customBaseUrl": "",
+      "enabledSkillIds": [
+        "07-production-growth-free",
+        "07-production-growth-medium",
+        "07-production-growth-high"
+      ]
+    }
+  }
+}

@@ -12,6 +12,7 @@ import {
 } from '../data/blenderScenes';
 import { BlenderModelLoader } from './BlenderModelLoader';
 import { CityAnimator } from './CityAnimator';
+import { CityTraffic } from './CityTraffic';
 import {
   DEFAULT_WEATHER_STATE,
   WeatherSystem,
@@ -82,8 +83,8 @@ const MOOD_PALETTES: Record<SceneMood, MoodPalette> = {
     mid: 0x455f85,
     horizon: 0x9aa9bd,
     fog: 0x9aa9bd,
-    fogNear: 220,
-    fogFar: 620,
+    fogNear: 420,
+    fogFar: 1100,
     sunColor: 0xffd59f,
     sunIntensity: 2.35,
     sunPos: [70, 58, 62],
@@ -363,6 +364,7 @@ export class BlenderApp {
   private sceneRootGroup: THREE.Group;
   private weather: WeatherSystem;
   private cityAnimator: CityAnimator;
+  private readonly cityTraffic = new CityTraffic();
 
   private lastFrameTime = performance.now();
   private startTime = performance.now();
@@ -395,6 +397,7 @@ export class BlenderApp {
   private projVec = new THREE.Vector3();
 
   private stateListeners = new Set<(snap: AppStateSnapshot) => void>();
+  private frameHooks = new Set<(dt: number, elapsed: number) => void>();
   private calloutCallback: ((items: ProjectedCallout[]) => void) | null = null;
   private contextLostHandler: (e: Event) => void;
   private resizeHandler: () => void;
@@ -580,6 +583,27 @@ export class BlenderApp {
     this.calloutCallback = cb;
   }
 
+  /** Read-only Three.js context accessor for non-destructive digital twin bridges. */
+  public getThreeContext(): {
+    scene: THREE.Scene;
+    camera: THREE.PerspectiveCamera;
+    sceneRootGroup: THREE.Group;
+  } {
+    return {
+      scene: this.scene,
+      camera: this.camera,
+      sceneRootGroup: this.sceneRootGroup,
+    };
+  }
+
+  /** Register an optional per-frame hook invoked safely after existing animations. */
+  public registerFrameHook(cb: (dt: number, elapsed: number) => void): () => void {
+    this.frameHooks.add(cb);
+    return () => {
+      this.frameHooks.delete(cb);
+    };
+  }
+
   public toggleCallouts(): void {
     this.showCallouts = !this.showCallouts;
     this.emitState();
@@ -617,6 +641,7 @@ export class BlenderApp {
       this.activeModel = group;
       this.sceneRootGroup.add(group);
       this.cityAnimator.attach(key === 'TT_Campus' ? group : null);
+      this.cityTraffic.attach(key === 'TT_Campus' ? group : null);
 
       this.controls.minDistance = meta.minDist;
       this.controls.maxDistance = meta.maxDist;
@@ -899,7 +924,15 @@ export class BlenderApp {
 
     this.weather.update(dt, elapsed);
     this.cityAnimator.update(elapsed);
+    this.cityTraffic.update(dt);
     this.dampAtmosphere(dt);
+    for (const hook of this.frameHooks) {
+      try {
+        hook(dt, elapsed);
+      } catch {
+        // Keep core 3D render loop resilient against optional bridge hooks
+      }
+    }
 
     this.controls.update();
     this.renderer.render(this.scene, this.camera);

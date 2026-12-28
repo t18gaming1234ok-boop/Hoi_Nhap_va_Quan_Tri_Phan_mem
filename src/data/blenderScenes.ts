@@ -5,7 +5,6 @@ export type BlenderSceneKey =
   | 'TT_CEO_Thanh'
   | 'TT_Lobby'
   | 'TT_WebStudio'
-  | 'TT_GameStudio'
   | 'TT_Medical'
   | 'TT_Recreation';
 
@@ -84,13 +83,6 @@ function buildZones(key: BlenderSceneKey): SceneZone[] {
         navigateTo: 'TT_WebStudio',
       },
       {
-        id: 'game-studio',
-        title: 'KHU LẬP TRÌNH GAME',
-        subtitle: 'Game Studio · Tầng 10 →',
-        anchor: [-14.0, 17.5, 0.5],
-        navigateTo: 'TT_GameStudio',
-      },
-      {
         id: 'grand-lobby',
         title: 'SẢNH LỄ TÂN',
         subtitle: 'Grand Lobby →',
@@ -121,7 +113,7 @@ function buildZones(key: BlenderSceneKey): SceneZone[] {
         id: 'marina',
         title: 'BẾN DU THUYỀN',
         subtitle: 'TT Marina Promenade',
-        anchor: [13.0, 1.2, 24.4],
+        anchor: [13, 1.2, 52],
       },
       {
         id: 'metro-station',
@@ -133,7 +125,7 @@ function buildZones(key: BlenderSceneKey): SceneZone[] {
         id: 'ferris-lotus',
         title: 'ĐU QUAY & HỒ SEN',
         subtitle: 'Cầu Thê Húc · Đình bát giác',
-        anchor: [106.0, 32.0, -92.0],
+        anchor: [106, 27, -95],
       },
       {
         id: 'east-beach',
@@ -141,19 +133,6 @@ function buildZones(key: BlenderSceneKey): SceneZone[] {
         subtitle: 'Boardwalk & Cầu tàu phía Đông',
         anchor: [96.0, 1.8, -16.0],
       },
-    ];
-  }
-
-  if (key === 'TT_GameStudio') {
-    return [
-      { id: 'gs-design', title: '1. GAME DESIGN', subtitle: 'Bàn địa hình 3D & tường cốt truyện', anchor: [-9.0, 1.6, -7.2] },
-      { id: 'gs-art', title: '2. GAME ART & 3D', subtitle: '18 trạm Cintiq · tủ maquette', anchor: [-0.3, 1.6, -8.2] },
-      { id: 'gs-anim', title: '3. ANIMATION & VFX', subtitle: 'MoCap phông xanh · rigging · dựng phim', anchor: [9.0, 2.6, -7.3] },
-      { id: 'gs-eng', title: '4. GAME ENGINEERING', subtitle: 'Pod 3 màn hình · Scrum pod', anchor: [-9.7, 1.6, 0.4] },
-      { id: 'gs-server', title: 'SERVER ROOM', subtitle: '10 tủ rack build farm', anchor: [-11.5, 2.2, 6.6] },
-      { id: 'gs-audio', title: '5. AUDIO & SOUND', subtitle: 'Mixing console · phòng thu · foley', anchor: [0.7, 1.8, -0.3] },
-      { id: 'gs-qa', title: '6. QA & PLAYTEST', subtitle: 'Console lounge · VR bay · racing sim', anchor: [-1.2, 1.4, 7.8] },
-      { id: 'gs-prod', title: '7. PRODUCTION & LIVEOPS', subtitle: 'War room & tường analytics', anchor: [9.0, 1.6, 7.4] },
     ];
   }
 
@@ -196,101 +175,27 @@ function buildZones(key: BlenderSceneKey): SceneZone[] {
 
   if (key === 'TT_WebStudio') {
     return [
-      {
-        id: 'web-dev-pods',
-        title: 'KHU DEV PODS',
-        subtitle: '44 chỗ · Full-stack & Frontend',
-        anchor: [-9.0, 1.4, 3.0],
-      },
-      {
-        id: 'web-ux-kiosk',
-        title: 'UX KIOSK & DEVICE LAB',
-        subtitle: 'Kiểm thử đa thiết bị',
-        anchor: [-9.9, 1.8, -6.4],
-      },
-      {
-        id: 'web-uiux-lab',
-        title: 'PHÒNG UI/UX LAB',
-        subtitle: 'Thiết kế giao diện & User Flow',
-        anchor: [-1.9, 1.8, -6.7],
-      },
-      {
-        id: 'web-ai-data',
-        title: 'PHÒNG AI & DATA',
-        subtitle: 'Tích hợp AI & phân tích dữ liệu',
-        anchor: [3.5, 1.8, -6.7],
-      },
-      {
-        id: 'web-lead',
-        title: 'LEAD OFFICE',
-        subtitle: 'Tech Lead · Tường đá cẩm thạch',
-        anchor: [9.1, 1.8, -6.4],
-      },
-      {
-        id: 'web-meeting',
-        title: 'PHÒNG HỌP KÍNH CONG',
-        subtitle: 'Review kiến trúc & sprint',
-        anchor: [8.4, 1.6, -1.4],
-      },
-      {
-        id: 'web-cafe',
-        title: 'CAFE HUB & BIOPHILIC',
-        subtitle: 'Quầy bar đá · Booth thư giãn',
-        anchor: [3.6, 1.6, -0.1],
-      },
-      {
-        id: 'web-demo',
-        title: 'DEMO LOUNGE & BAN CÔNG',
-        subtitle: 'Màn hình cong & sky balcony',
-        anchor: [4.5, 1.4, 6.5],
-      },
+      { id: 'ws-ba', title: '1. PRODUCT & BA', subtitle: 'Phân tích nghiệp vụ & sản phẩm', anchor: [-9.77, 1.6, -8.03] },
+      { id: 'ws-ux', title: '2. UI/UX & BRAND', subtitle: 'Thiết kế giao diện & trải nghiệm', anchor: [-2.99, 1.8, -8.25] },
+      { id: 'ws-fe', title: '3. FRONTEND & WEB 3D', subtitle: 'Lập trình giao diện', anchor: [8.51, 2.2, -9.09] },
+      { id: 'ws-be', title: '4. BACKEND & DATABASE', subtitle: 'Hệ thống & dữ liệu', anchor: [-8.85, 1.6, 6.77] },
+      { id: 'ws-ops', title: '5. DEVOPS & SECURITY', subtitle: 'Hạ tầng cloud & bảo mật', anchor: [7.89, 2.4, -1.9] },
+      { id: 'ws-qa', title: '6. WEB QA & AUTOMATION', subtitle: 'Kiểm thử chất lượng web', anchor: [2.66, 1.5, 8.03] },
+      { id: 'ws-seo', title: '7. CONTENT, SEO & GROWTH', subtitle: 'Nội dung & tăng trưởng', anchor: [10.4, 1.7, 6.77] },
+      { id: 'ws-core', title: 'COFFEE CORE', subtitle: 'Pantry & vườn đứng', anchor: [-2.57, 2.0, -0.0] },
     ];
   }
 
   if (key === 'TT_CEO_Thanh') {
     return [
-      {
-        id: 'ceo-office',
-        title: 'PHÒNG GIÁM ĐỐC THÀNH',
-        subtitle: 'Bàn Walnut & Command Wall 3 màn hình',
-        anchor: [-5.0, 1.8, -5.8],
-      },
-      {
-        id: 'ceo-pool',
-        title: 'HỒ BƠI VÔ CỰC SKY POOL',
-        subtitle: 'Infinity Pool & Sun Deck',
-        anchor: [-10.4, 1.0, 0.0],
-      },
-      {
-        id: 'ceo-boardroom',
-        title: 'PHÒNG HỌP VIP BOARDROOM',
-        subtitle: 'Bàn cẩm thạch 12 ghế da Cognac',
-        anchor: [2.0, 1.8, -5.8],
-      },
-      {
-        id: 'ceo-reception',
-        title: 'SẢNH LỄ TÂN & MÔ HÌNH THÁP',
-        subtitle: 'Reception Marble & TT Tower Vitrine',
-        anchor: [0.8, 1.8, 0.4],
-      },
-      {
-        id: 'ceo-bar',
-        title: 'QUẦY RƯỢU & CAFE ISLAND',
-        subtitle: 'Tủ rượu vang & Bar đá cẩm thạch',
-        anchor: [4.5, 1.8, 1.2],
-      },
-      {
-        id: 'ceo-lounge',
-        title: 'EXECUTIVE LOUNGE & BAN CÔNG',
-        subtitle: 'Tiếp khách VIP & Sky Terrace',
-        anchor: [-4.8, 1.5, 5.2],
-      },
-      {
-        id: 'ceo-suite',
-        title: 'PRIVATE SUITE & SPA BATH',
-        subtitle: 'Phòng nghỉ dưỡng & Bồn tắm cẩm thạch',
-        anchor: [8.8, 1.8, -3.5],
-      },
+      { id: 'ceo-office', title: 'PHÒNG GIÁM ĐỐC', subtitle: 'Bàn óc chó & kệ trưng bày', anchor: [-9.02, 1.8, -5.73] },
+      { id: 'ceo-ai', title: 'TƯỜNG ĐIỀU HÀNH AI', subtitle: 'Màn hình cong 2 tầng', anchor: [-12.7, 2.6, -8.75] },
+      { id: 'ceo-vip', title: 'PHÒNG HỌP VIP', subtitle: 'Bàn đá 10 ghế da', anchor: [0.08, 1.8, -7.24] },
+      { id: 'ceo-suite', title: 'PHÒNG NGHỈ RIÊNG', subtitle: 'Giường king & tủ kính', anchor: [7.87, 1.6, -8.32] },
+      { id: 'ceo-spa', title: 'PHÒNG TẮM SPA', subtitle: 'Bồn tắm đá độc lập', anchor: [12.3, 1.6, -8.97] },
+      { id: 'ceo-tower', title: 'MÔ HÌNH THÁP TT', subtitle: 'Tủ kính trung tâm', anchor: [0.12, 2.8, 2.59] },
+      { id: 'ceo-bar', title: 'BAR & PHÒNG ĂN', subtitle: 'Đảo đá đen & tủ rượu', anchor: [10.45, 1.8, 3.32] },
+      { id: 'ceo-pool', title: 'BỂ BƠI VÔ CỰC', subtitle: 'Sân thượng gỗ teak', anchor: [-9.1, 1.0, 9.05] },
     ];
   }
 
@@ -354,10 +259,10 @@ export const BLENDER_SCENES: BlenderSceneMeta[] = [
     subtitleVi: 'HANOI TECH CITY 320M × 220M · CLICK TÒA NHÀ ĐỂ KHÁM PHÁ',
     modelUrl: '/models/campus.glb',
     mood: 'sunset-campus',
-    cameraPos: [-112, 82, 146],
-    cameraTarget: [10, 10, -18],
+    cameraPos: [-78, 205, 232],
+    cameraTarget: [6, 6, -24],
     minDist: 20,
-    maxDist: 380,
+    maxDist: 480,
     zones: buildZones('TT_Campus'),
   },
   {
@@ -366,13 +271,13 @@ export const BLENDER_SCENES: BlenderSceneMeta[] = [
     group: 'hq',
     tabLabel: 'GĐ Thành',
     titleVi: 'PHÒNG GIÁM ĐỐC THÀNH (CEO PENTHOUSE)',
-    subtitleVi: 'BLENDER 3D · 24M × 18M · 9 ULTRA-LUXURY ASSETS',
+    subtitleVi: 'BLENDER 3D · 28M × 22M · 616 M² · BỂ BƠI VÔ CỰC',
     modelUrl: '/models/ceo-thanh.glb',
     mood: 'ceo-penthouse',
-    cameraPos: [-29.5, 31.5, 34.5],
-    cameraTarget: [0.4, 0.6, 0.0],
+    cameraPos: [16.7, 33.6, 36.5],
+    cameraTarget: [-0.6, 0.0, 0.8],
     minDist: 6,
-    maxDist: 68,
+    maxDist: 85,
     zones: buildZones('TT_CEO_Thanh'),
   },
   {
@@ -395,30 +300,15 @@ export const BLENDER_SCENES: BlenderSceneMeta[] = [
     slug: 'web-studio',
     group: 'web',
     tabLabel: 'Web Studio',
-    titleVi: 'KHU LẬP TRÌNH WEB (WEB STUDIO · TẦNG 12)',
-    subtitleVi: 'BLENDER 3D · 24M × 18M · THEO MẶT BẰNG LEVEL 12',
+    titleVi: 'KHU LẬP TRÌNH WEB (WEB STUDIO · 7 PHÒNG BAN)',
+    subtitleVi: 'BLENDER 3D · 28M × 22M · 616 M² · 18 ASSET',
     modelUrl: '/models/web-studio.glb',
     mood: 'web-daylight',
-    cameraPos: [26.9, 25.3, 27.5],
-    cameraTarget: [-0.2, 0.0, 0.4],
+    cameraPos: [17.6, 31.0, 37.8],
+    cameraTarget: [0.0, 0.0, 0.3],
     minDist: 6,
-    maxDist: 68,
+    maxDist: 85,
     zones: buildZones('TT_WebStudio'),
-  },
-  {
-    key: 'TT_GameStudio',
-    slug: 'game-studio',
-    group: 'web',
-    tabLabel: 'Game Studio',
-    titleVi: 'KHU LẬP TRÌNH GAME (7 PHÒNG BAN · TẦNG 10)',
-    subtitleVi: 'BLENDER 3D · 28M × 22M · 616 M² · 27 ASSET',
-    modelUrl: '/models/game-studio.glb',
-    mood: 'web-daylight',
-    cameraPos: [-16.1, 33.4, 39.3],
-    cameraTarget: [0.0, 0.0, 0.2],
-    minDist: 6,
-    maxDist: 80,
-    zones: buildZones('TT_GameStudio'),
   },
   {
     key: 'TT_Medical',

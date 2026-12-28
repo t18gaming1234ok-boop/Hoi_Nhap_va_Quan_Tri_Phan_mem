@@ -1,0 +1,134 @@
+{
+ "TT_WebStudio": [
+  [
+   "ws-ba",
+   "1. PRODUCT & BA",
+   "Phân tích nghiệp vụ & sản phẩm",
+   -9.77,
+   1.6,
+   -8.03
+  ],
+  [
+   "ws-ux",
+   "2. UI/UX & BRAND",
+   "Thiết kế giao diện & trải nghiệm",
+   -2.99,
+   1.8,
+   -8.25
+  ],
+  [
+   "ws-fe",
+   "3. FRONTEND & WEB 3D",
+   "Lập trình giao diện",
+   8.51,
+   2.2,
+   -9.09
+  ],
+  [
+   "ws-be",
+   "4. BACKEND & DATABASE",
+   "Hệ thống & dữ liệu",
+   -8.85,
+   1.6,
+   6.77
+  ],
+  [
+   "ws-ops",
+   "5. DEVOPS & SECURITY",
+   "Hạ tầng cloud & bảo mật",
+   7.89,
+   2.4,
+   -1.9
+  ],
+  [
+   "ws-qa",
+   "6. WEB QA & AUTOMATION",
+   "Kiểm thử chất lượng web",
+   2.66,
+   1.5,
+   8.03
+  ],
+  [
+   "ws-seo",
+   "7. CONTENT, SEO & GROWTH",
+   "Nội dung & tăng trưởng",
+   10.4,
+   1.7,
+   6.77
+  ],
+  [
+   "ws-core",
+   "COFFEE CORE",
+   "Pantry & vườn đứng",
+   -2.57,
+   2.0,
+   -0.0
+  ]
+ ],
+ "TT_CEO_Thanh": [
+  [
+   "ceo-office",
+   "PHÒNG GIÁM ĐỐC",
+   "Bàn óc chó & kệ trưng bày",
+   -9.02,
+   1.8,
+   -5.73
+  ],
+  [
+   "ceo-ai",
+   "TƯỜNG ĐIỀU HÀNH AI",
+   "Màn hình cong 2 tầng",
+   -12.7,
+   2.6,
+   -8.75
+  ],
+  [
+   "ceo-vip",
+   "PHÒNG HỌP VIP",
+   "Bàn đá 10 ghế da",
+   0.08,
+   1.8,
+   -7.24
+  ],
+  [
+   "ceo-suite",
+   "PHÒNG NGHỈ RIÊNG",
+   "Giường king & tủ kính",
+   7.87,
+   1.6,
+   -8.32
+  ],
+  [
+   "ceo-spa",
+   "PHÒNG TẮM SPA",
+   "Bồn tắm đá độc lập",
+   12.3,
+   1.6,
+   -8.97
+  ],
+  [
+   "ceo-tower",
+   "MÔ HÌNH THÁP TT",
+   "Tủ kính trung tâm",
+   0.12,
+   2.8,
+   2.59
+  ],
+  [
+   "ceo-bar",
+   "BAR & PHÒNG ĂN",
+   "Đảo đá đen & tủ rượu",
+   10.45,
+   1.8,
+   3.32
+  ],
+  [
+   "ceo-pool",
+   "BỂ BƠI VÔ CỰC",
+   "Sân thượng gỗ teak",
+   -9.1,
+   1.0,
+   9.05
+  ]
+ ]
+}

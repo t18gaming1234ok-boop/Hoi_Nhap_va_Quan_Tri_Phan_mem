@@ -4,7 +4,8 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "npm --prefix server/web-studio run start",
+    "dev:vite-only": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview"
   },

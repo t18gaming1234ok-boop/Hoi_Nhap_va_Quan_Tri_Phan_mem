@@ -7,6 +7,7 @@ dist/
 _backup_*/
 *.blend1
 *.blend2
+*.blend@
 
 # Environment & logs
 .env
@@ -19,3 +20,9 @@ npm-debug.log*
 Thumbs.db
 .vscode/
 .idea/
+
+# AI Web Studio (isolated backend deps, API keys vault, generated workspaces)
+server/web-studio/node_modules/
+server/web-studio/data/secrets.json
+server/web-studio/data/zalo-secretary.json
+workspaces/web-studio/

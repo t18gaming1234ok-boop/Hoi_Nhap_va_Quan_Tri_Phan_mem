@@ -1,0 +1,26 @@
+Poly Molly Free License (v1.2 · Last updated: November 10, 2026)
+Publisher: Mercandi Media LLC, 112 Capitol Trail, Suite A175, Newark, DE 19711, USA
+Source: https://polymolly.dev/
+License URL: https://polymolly.dev/license
+
+15 Characters Mapped to TT GROUP Facilities (Y Tế, Khu Vui Chơi, Sảnh Lễ Tân):
+[TT_Medical]
+1. med-01-doctor.glb       <- doctor
+2. med-02-doctor-f.glb     <- doctor-f
+3. med-03-nurse.glb        <- nurse-f
+4. med-04-lab.glb          <- lab-tech
+5. med-05-patient.glb      <- patient-f
+
+[TT_Recreation]
+6. rec-01-gamer.glb        <- lan-gamer
+7. rec-02-gamer-f.glb      <- lan-gamer-f
+8. rec-03-arcade.glb       <- arcade-teen
+9. rec-04-athlete.glb      <- athlete-f
+10. rec-05-bartender.glb   <- hotel-bartender
+
+[TT_Lobby]
+11. lob-01-reception.glb   <- hotel-receptionist-f
+12. lob-02-concierge.glb   <- concierge
+13. lob-03-security.glb    <- security-screener
+14. lob-04-barista.glb     <- barista
+15. lob-05-vip.glb         <- business-traveller

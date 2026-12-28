@@ -1,0 +1,19 @@
+Poly Molly Free License (v1.2 · Last updated: November 10, 2026)
+Publisher: Mercandi Media LLC, 112 Capitol Trail, Suite A175, Newark, DE 19711, USA
+Source: https://polymolly.dev/
+License URL: https://polymolly.dev/license
+
+Summary:
+- Free for personal and commercial use. No payment, no account, no attribution required.
+- Permitted: use, copy, modify, recolor, retexture, re-rig, convert, combine, and embed inside finished applications/products.
+- Prohibited: reselling/redistributing standalone files or packs, uploading to asset stores, training/fine-tuning AI models, building competing asset catalogs, bulk scraping.
+- Animation clips may include motions from the Universal Animation Library by Quaternius (CC0, public domain).
+
+7 Office Characters Mapped to TT GROUP – WEB STUDIO AI Agents:
+1. 01_office-manager.glb  <- https://polymolly.dev/characters/office-manager  -> 01-product-ba (Product & BA Agent)
+2. 02_office-worker.glb   <- https://polymolly.dev/characters/office-worker   -> 02-uiux-brand (UI/UX Agent)
+3. 03_it-tech.glb         <- https://polymolly.dev/characters/it-tech         -> 03-frontend-web3d (Frontend Agent)
+4. 04_it-tech-f.glb       <- https://polymolly.dev/characters/it-tech-f       -> 04-backend-db (Backend Agent)
+5. 05_office-clerk.glb    <- https://polymolly.dev/characters/office-clerk    -> 05-devops-security (DevOps Agent)
+6. 06_office-clerk-f.glb  <- https://polymolly.dev/characters/office-clerk-f  -> 06-qa-automation (QA Agent)
+7. 07_power-suit-f.glb    <- https://polymolly.dev/characters/power-suit-f    -> 07-production-growth (Content Agent)

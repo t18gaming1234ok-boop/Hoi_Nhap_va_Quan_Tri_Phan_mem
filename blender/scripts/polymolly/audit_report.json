@@ -1,0 +1,529 @@
+[
+  {
+    "department": "01-product-ba",
+    "agent": "Product & BA Agent",
+    "rawFile": "01_office-manager.glb",
+    "outFile": "agent-01-ba.glb",
+    "rawBytes": 1179288,
+    "outBytes": 404692,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 3692,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.4049,
+        0.3961
+      ],
+      "y": [
+        -0.1984,
+        0.1717
+      ],
+      "z": [
+        -0.0,
+        1.7837
+      ],
+      "height": 1.7837
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.85,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 14,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 14,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  },
+  {
+    "department": "02-uiux-brand",
+    "agent": "UI/UX Agent",
+    "rawFile": "02_office-worker.glb",
+    "outFile": "agent-02-ux.glb",
+    "rawBytes": 1314788,
+    "outBytes": 437060,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 2576,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.3265,
+        0.3182
+      ],
+      "y": [
+        -0.1563,
+        0.1394
+      ],
+      "z": [
+        -0.0,
+        1.6846
+      ],
+      "height": 1.6846
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.85,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_down",
+      "sit_drink",
+      "stand_up",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 23,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 16,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_down",
+      "sit_drink",
+      "stand_up",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  },
+  {
+    "department": "03-frontend-web3d",
+    "agent": "Frontend Agent",
+    "rawFile": "03_it-tech.glb",
+    "outFile": "agent-03-fe.glb",
+    "rawBytes": 1375464,
+    "outBytes": 446024,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 2992,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.34,
+        0.3297
+      ],
+      "y": [
+        -0.1709,
+        0.1362
+      ],
+      "z": [
+        -0.0,
+        1.7761
+      ],
+      "height": 1.7761
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.5,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_down",
+      "sit_drink",
+      "stand_up",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 23,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 16,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_down",
+      "sit_drink",
+      "stand_up",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  },
+  {
+    "department": "04-backend-db",
+    "agent": "Backend Agent",
+    "rawFile": "04_it-tech-f.glb",
+    "outFile": "agent-04-be.glb",
+    "rawBytes": 1355880,
+    "outBytes": 443348,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 2862,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.3041,
+        0.2947
+      ],
+      "y": [
+        -0.1515,
+        0.1984
+      ],
+      "z": [
+        -0.0,
+        1.6449
+      ],
+      "height": 1.6449
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.5,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_down",
+      "sit_drink",
+      "stand_up",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 23,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 16,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_down",
+      "sit_drink",
+      "stand_up",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  },
+  {
+    "department": "05-devops-security",
+    "agent": "DevOps Agent",
+    "rawFile": "05_office-clerk.glb",
+    "outFile": "agent-05-ops.glb",
+    "rawBytes": 1421056,
+    "outBytes": 452568,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 3312,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.3676,
+        0.3595
+      ],
+      "y": [
+        -0.166,
+        0.1582
+      ],
+      "z": [
+        -0.0,
+        1.744
+      ],
+      "height": 1.7441
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.5,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_down",
+      "sit_drink",
+      "stand_up",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 23,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 16,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_down",
+      "sit_drink",
+      "stand_up",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  },
+  {
+    "department": "06-qa-automation",
+    "agent": "QA Agent",
+    "rawFile": "06_office-clerk-f.glb",
+    "outFile": "agent-06-qa.glb",
+    "rawBytes": 1118332,
+    "outBytes": 412584,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 3814,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.3267,
+        0.3192
+      ],
+      "y": [
+        -0.1863,
+        0.1897
+      ],
+      "z": [
+        -0.0,
+        1.6598
+      ],
+      "height": 1.6599
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.5,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 11,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 14,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  },
+  {
+    "department": "07-production-growth",
+    "agent": "Content Agent",
+    "rawFile": "07_power-suit-f.glb",
+    "outFile": "agent-07-content.glb",
+    "rawBytes": 1208308,
+    "outBytes": 410208,
+    "removedBoneShapes": [
+      "Icosphere"
+    ],
+    "boneCount": 25,
+    "meshCount": 20,
+    "totalTris": 3746,
+    "unweightedVerts": 0,
+    "bboxIdle": {
+      "x": [
+        -0.3345,
+        0.325
+      ],
+      "y": [
+        -0.1909,
+        0.1943
+      ],
+      "z": [
+        -0.0,
+        1.7003
+      ],
+      "height": 1.7003
+    },
+    "materials": [
+      {
+        "name": "pm_palette",
+        "roughness": 0.85,
+        "metallic": 0.0
+      }
+    ],
+    "keptOriginalClips": [
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ],
+    "prunedClipCount": 14,
+    "authoredClips": [
+      "Sit_Typing",
+      "Sit_Thinking",
+      "Sit_Idle_Rest"
+    ],
+    "exportedClipCount": 14,
+    "exportedClips": [
+      "Sit_Idle_Rest",
+      "Sit_Thinking",
+      "Sit_Typing",
+      "drink",
+      "idle",
+      "interact",
+      "relaxed",
+      "sit",
+      "sit_desk",
+      "sit_drink",
+      "talk",
+      "tpose",
+      "walk",
+      "wave"
+    ]
+  }
+]
