@@ -84,7 +84,8 @@ Mở trình duyệt tại: **`http://127.0.0.1:5173/`**
 > **Lưu ý bảo mật:** File khóa API (`server/web-studio/data/secrets.json`), cấu hình Zalo cá nhân (`server/web-studio/data/zalo-secretary.json`) và dữ liệu dự án sinh ra (`workspaces/web-studio/`) đã được loại trừ trong `.gitignore` để không bao giờ bị lộ lên GitHub.
 
 ---
-
+Giảng viên hướng dẫn: Thầy Lê Trung Hiếu
 ## 👥 Thành viên nhóm
+Nhóm trưởng: 181020535 - Trần Văn Thành
+Thành viên: 1871020311 - Phùn Quang Huy
 
-> *(Chủ dự án sẽ bổ sung danh sách thành viên nhóm sau.)*
